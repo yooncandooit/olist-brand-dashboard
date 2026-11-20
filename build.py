@@ -9,7 +9,7 @@ import duckdb
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).parent
-TABLES = ["brand_lines", "order_items", "reviews", "orders", "sellers"]
+TABLES = ["brand_lines", "order_items", "reviews", "orders", "sellers", "sim_clock"]
 
 
 LABELS = ROOT / "data/review_labels.parquet"

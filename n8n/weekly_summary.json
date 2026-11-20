@@ -1,0 +1,228 @@
+{
+  "name": "매주 브랜드 라인 요약",
+  "nodes": [
+    {
+      "id": "구역: 실행",
+      "name": "구역: 실행",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        60
+      ],
+      "parameters": {
+        "content": "## 실행\n매주 월요일 09:00 또는 수동 실행",
+        "width": 260,
+        "height": 420,
+        "color": 7
+      }
+    },
+    {
+      "id": "구역: DB 조회",
+      "name": "구역: DB 조회",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        60
+      ],
+      "parameters": {
+        "content": "## DB 조회\n최근 7일 vs 그 전 7일, 나빠진 라인만",
+        "width": 520,
+        "height": 420,
+        "color": 4
+      }
+    },
+    {
+      "id": "구역: 알림 발송",
+      "name": "구역: 알림 발송",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        760,
+        60
+      ],
+      "parameters": {
+        "content": "## 알림 발송",
+        "width": 500,
+        "height": 420,
+        "color": 5
+      }
+    },
+    {
+      "id": "매주 월 09:00",
+      "name": "매주 월 09:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        180
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "수동 실행",
+      "name": "수동 실행",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        360
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "시뮬레이션 날짜 읽기",
+      "name": "시뮬레이션 날짜 읽기",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        280,
+        260
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "select today from sim_clock;",
+        "options": {}
+      },
+      "credentials": {
+        "postgres": {
+          "id": "",
+          "name": "Olist PostgreSQL"
+        }
+      }
+    },
+    {
+      "id": "나빠진 브랜드 라인 조회",
+      "name": "나빠진 브랜드 라인 조회",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        520,
+        260
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- 매주 요약: 최근 7일과 그 전 7일을 브랜드 라인별로 비교해 나빠진 라인만 남긴다\nwith clock as (select today::timestamp as today from sim_clock),\nwin as (\n    select\n        o.brand_line,\n        case when o.purchased_at >= c.today - interval '7 days' then 'this' else 'prev' end as wk,\n        o.is_late,\n        o.delivered_at,\n        o.review_score,\n        l.complaint_type\n    from orders o\n    cross join clock c\n    left join reviews r using (order_id)\n    left join review_labels l using (review_id)\n    where o.purchased_at >= c.today - interval '14 days'\n      and o.purchased_at < c.today\n      and o.brand_line is not null\n      and o.brand_line <> '미분류'\n      and o.order_status not in ('canceled', 'unavailable')\n),\nagg as (\n    select\n        brand_line,\n        wk,\n        count(*) as orders,\n        avg(case when is_late then 1.0 else 0 end) filter (where delivered_at is not null) as late_rate,\n        avg(review_score) as avg_score,\n        avg(case when complaint_type not in ('none') then 1.0 else 0 end) filter (where complaint_type is not null) as complaint_rate\n    from win\n    group by 1, 2\n)\nselect\n    (select today::date from sim_clock) as today,\n    t.brand_line,\n    t.orders,\n    p.orders as prev_orders,\n    round(100 * t.late_rate::numeric, 1) as late_pct,\n    round(100 * (t.late_rate - p.late_rate)::numeric, 1) as late_change_pp,\n    round(t.avg_score::numeric, 2) as avg_score,\n    round((t.avg_score - p.avg_score)::numeric, 2) as score_change,\n    round(100 * (t.complaint_rate - p.complaint_rate)::numeric, 1) as complaint_change_pp\nfrom agg t\njoin agg p on p.brand_line = t.brand_line and p.wk = 'prev'\nwhere t.wk = 'this'\n  -- 주문이 적으면 비율이 크게 출렁여서 양쪽 주 모두 30건 이상인 라인만 본다\n  and t.orders >= 30 and p.orders >= 30\n  and (t.late_rate > p.late_rate + 0.02 or t.avg_score < p.avg_score - 0.1 or t.complaint_rate > p.complaint_rate + 0.03)\norder by score_change, late_change_pp desc;\n",
+        "options": {}
+      },
+      "alwaysOutputData": true,
+      "credentials": {
+        "postgres": {
+          "id": "",
+          "name": "Olist PostgreSQL"
+        }
+      }
+    },
+    {
+      "id": "메일 본문 만들기",
+      "name": "메일 본문 만들기",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        820,
+        260
+      ],
+      "parameters": {
+        "jsCode": "const rows = $input.all().map(i => i.json).filter(r => r.brand_line);\nconst sign = v => v === null || v === undefined ? '-' : (v > 0 ? '+' : '') + v;\nconst body = rows.length === 0 ? '<p>지난주보다 나빠진 브랜드 라인이 없습니다.</p>' :\n  '<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse;font-size:13px\">' +\n  '<tr><th>브랜드 라인</th><th>주문(전주)</th><th>지연률</th><th>지연률 변화</th><th>평균 점수</th><th>점수 변화</th><th>불만 비율 변화</th></tr>' +\n  rows.map(r => `<tr><td>${r.brand_line}</td><td>${r.orders} (${r.prev_orders})</td><td>${r.late_pct ?? '-'}%</td>` +\n    `<td>${sign(r.late_change_pp)}%p</td><td>${r.avg_score ?? '-'}</td><td>${sign(r.score_change)}</td><td>${sign(r.complaint_change_pp)}%p</td></tr>`).join('') +\n  '</table>';\nconst today = rows[0]?.today ?? $('시뮬레이션 날짜 읽기').first().json.today;\nreturn [{ json: { subject: `[주간 요약] ${String(today).slice(0, 10)} 나빠진 브랜드 라인 ${rows.length}개`,\n  html: `<h3>최근 7일 vs 그 전 7일</h3><p>지연률 +2%p, 평균 점수 -0.1, 불만 비율 +3%p 중 하나라도 넘은 라인만 보여 줍니다.</p>${body}` } }];"
+      }
+    },
+    {
+      "id": "Gmail 발송",
+      "name": "Gmail 발송",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1060,
+        260
+      ],
+      "parameters": {
+        "fromEmail": "받는주소@gmail.com",
+        "toEmail": "받는주소@gmail.com",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "html",
+        "html": "={{ $json.html }}",
+        "options": {}
+      },
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "Gmail SMTP"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "매주 월 09:00": {
+      "main": [
+        [
+          {
+            "node": "시뮬레이션 날짜 읽기",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "수동 실행": {
+      "main": [
+        [
+          {
+            "node": "시뮬레이션 날짜 읽기",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "시뮬레이션 날짜 읽기": {
+      "main": [
+        [
+          {
+            "node": "나빠진 브랜드 라인 조회",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "나빠진 브랜드 라인 조회": {
+      "main": [
+        [
+          {
+            "node": "메일 본문 만들기",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "메일 본문 만들기": {
+      "main": [
+        [
+          {
+            "node": "Gmail 발송",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Seoul"
+  }
+}

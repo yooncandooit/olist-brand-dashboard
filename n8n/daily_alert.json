@@ -1,0 +1,241 @@
+{
+  "name": "매일 주문 알림 (지연 위험·미배송)",
+  "nodes": [
+    {
+      "id": "구역: 실행",
+      "name": "구역: 실행",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -60,
+        60
+      ],
+      "parameters": {
+        "content": "## 실행\n매일 09:00 또는 수동 실행",
+        "width": 260,
+        "height": 420,
+        "color": 7
+      }
+    },
+    {
+      "id": "구역: DB 조회",
+      "name": "구역: DB 조회",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        60
+      ],
+      "parameters": {
+        "content": "## DB 조회\n어제 주문의 지연 위험 점수 + 예정일 지난 미배송 주문",
+        "width": 260,
+        "height": 420,
+        "color": 4
+      }
+    },
+    {
+      "id": "구역: 알림 발송",
+      "name": "구역: 알림 발송",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        500,
+        60
+      ],
+      "parameters": {
+        "content": "## 알림 발송\nHTML 표로 만들어 Gmail로 보냄",
+        "width": 500,
+        "height": 420,
+        "color": 5
+      }
+    },
+    {
+      "id": "구역: 데모용 시계",
+      "name": "구역: 데모용 시계",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1020,
+        60
+      ],
+      "parameters": {
+        "content": "## 데모용 시계\n공개 데이터라 하루씩 날짜를 넘긴다",
+        "width": 260,
+        "height": 420,
+        "color": 3
+      }
+    },
+    {
+      "id": "매일 09:00",
+      "name": "매일 09:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        180
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "수동 실행",
+      "name": "수동 실행",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        360
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "지연 위험·미배송 조회",
+      "name": "지연 위험·미배송 조회",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        280,
+        260
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- 매일 알림: 어제 들어온 주문 중 지연 위험 상위 20건 + 예정일이 지났는데 아직 못 받은 주문\n-- 위험 점수 = 판매자 과거 지연률(주문 20건 기준으로 전체 평균에 당김) + 고객 지역 과거 지연률\n-- 2018-01 기준 시간 분할 검증: 상위 5% 주문의 실제 지연 19.7% vs 전체 9.2%\nwith clock as (select today::timestamp as today from sim_clock),\nhist as (\n    select o.* from orders o, clock c\n    where o.delivered_at is not null and o.delivered_at < c.today\n),\nbase as (select avg(case when is_late then 1.0 else 0 end) as r from hist),\nseller as (\n    select main_seller_id, count(*) as n, avg(case when is_late then 1.0 else 0 end) as r\n    from hist group by 1\n),\nstate as (\n    select customer_state, avg(case when is_late then 1.0 else 0 end) as r\n    from hist group by 1\n),\nrisk as (\n    select\n        'risk' as alert,\n        o.order_id,\n        o.brand_line,\n        o.customer_state,\n        o.purchased_at::date as purchased,\n        o.estimated_at::date as estimated,\n        round((100 * ((coalesce(s.n, 0) * coalesce(s.r, 0) + 20 * b.r) / (coalesce(s.n, 0) + 20)\n                     + coalesce(st.r, b.r)))::numeric, 1) as score\n    from orders o\n    cross join clock c\n    cross join base b\n    left join seller s using (main_seller_id)\n    left join state st using (customer_state)\n    where o.purchased_at >= c.today - interval '1 day'\n      and o.purchased_at < c.today\n      and o.order_status not in ('canceled', 'unavailable')\n    order by score desc\n    limit 20\n),\noverdue as (\n    select\n        'overdue' as alert,\n        o.order_id,\n        o.brand_line,\n        o.customer_state,\n        o.purchased_at::date,\n        o.estimated_at::date,\n        (c.today::date - o.estimated_at::date)::numeric as score\n    from orders o, clock c\n    where o.estimated_at < c.today\n      and o.purchased_at < c.today\n      and (o.delivered_at is null or o.delivered_at >= c.today)\n      and o.order_status not in ('canceled', 'unavailable')\n    order by score desc\n    limit 20\n)\nselect (select today::date from sim_clock) as today, * from risk\nunion all\nselect (select today::date from sim_clock), * from overdue;\n",
+        "options": {}
+      },
+      "alwaysOutputData": true,
+      "credentials": {
+        "postgres": {
+          "id": "",
+          "name": "Olist PostgreSQL"
+        }
+      }
+    },
+    {
+      "id": "메일 본문 만들기",
+      "name": "메일 본문 만들기",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        560,
+        260
+      ],
+      "parameters": {
+        "jsCode": "const rows = $input.all().map(i => i.json).filter(r => r.order_id);\nconst today = rows[0]?.today ?? '';\nconst risk = rows.filter(r => r.alert === 'risk');\nconst overdue = rows.filter(r => r.alert === 'overdue');\nconst table = (list, scoreLabel) => list.length === 0 ? '<p>해당 주문 없음</p>' :\n  '<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse;font-size:13px\">' +\n  `<tr><th>주문</th><th>브랜드 라인</th><th>지역</th><th>주문일</th><th>도착 예정일</th><th>${scoreLabel}</th></tr>` +\n  list.map(r => `<tr><td>${r.order_id.slice(0, 8)}</td><td>${r.brand_line ?? '-'}</td><td>${r.customer_state}</td>` +\n    `<td>${String(r.purchased).slice(0, 10)}</td><td>${String(r.estimated).slice(0, 10)}</td><td>${r.score}</td></tr>`).join('') +\n  '</table>';\nconst html = `<h3>${String(today).slice(0, 10)} 주문 알림</h3>` +\n  `<h4>어제 주문 중 지연 위험 상위 ${risk.length}건</h4>` +\n  '<p>점수 = 판매자 과거 지연률 + 고객 지역 과거 지연률 (%). 도착 예정일 전에 고객에게 먼저 안내할 후보입니다.</p>' +\n  table(risk, '위험 점수') +\n  `<h4>도착 예정일이 지났는데 아직 배송 완료가 아닌 주문 ${overdue.length}건</h4>` +\n  table(overdue, '지난 일수');\nreturn [{ json: { subject: `[주문 알림] ${String(today).slice(0, 10)} 지연 위험 ${risk.length}건 · 미배송 ${overdue.length}건`, html } }];"
+      }
+    },
+    {
+      "id": "Gmail 발송",
+      "name": "Gmail 발송",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        800,
+        260
+      ],
+      "parameters": {
+        "fromEmail": "받는주소@gmail.com",
+        "toEmail": "받는주소@gmail.com",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "html",
+        "html": "={{ $json.html }}",
+        "options": {}
+      },
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "Gmail SMTP"
+        }
+      }
+    },
+    {
+      "id": "시뮬레이션 날짜 +1일",
+      "name": "시뮬레이션 날짜 +1일",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        1080,
+        260
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "update sim_clock set today = today + 1 returning today;",
+        "options": {}
+      },
+      "credentials": {
+        "postgres": {
+          "id": "",
+          "name": "Olist PostgreSQL"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "매일 09:00": {
+      "main": [
+        [
+          {
+            "node": "지연 위험·미배송 조회",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "수동 실행": {
+      "main": [
+        [
+          {
+            "node": "지연 위험·미배송 조회",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "지연 위험·미배송 조회": {
+      "main": [
+        [
+          {
+            "node": "메일 본문 만들기",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "메일 본문 만들기": {
+      "main": [
+        [
+          {
+            "node": "Gmail 발송",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gmail 발송": {
+      "main": [
+        [
+          {
+            "node": "시뮬레이션 날짜 +1일",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Seoul"
+  }
+}
