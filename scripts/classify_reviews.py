@@ -4,6 +4,7 @@
 import argparse
 import os
 import time
+from concurrent.futures import ThreadPoolExecutor
 from enum import Enum
 from pathlib import Path
 
@@ -52,25 +53,39 @@ class Item(BaseModel):
     label: Label
 
 
-def classify(client, rows, batch):
+TOKENS = {"input": 0, "output": 0}
+
+
+def classify_chunk(client, chunk):
+    # 32자 review_id 대신 묶음 안 번호를 보내 입력·출력 토큰을 줄인다
+    payload = pd.DataFrame(chunk)[["title", "message"]].rename_axis("i").reset_index().to_json(orient="records", force_ascii=False)
+    for attempt in range(4):
+        try:
+            resp = client.models.generate_content(
+                model=MODEL,
+                contents=PROMPT + "\n리뷰 목록(JSON):\n" + payload,
+                config={"response_mime_type": "application/json", "response_schema": list[Item], "temperature": 0},
+            )
+            usage = resp.usage_metadata
+            TOKENS["input"] += usage.prompt_token_count or 0
+            TOKENS["output"] += (usage.candidates_token_count or 0) + (getattr(usage, "thoughts_token_count", 0) or 0)
+            return {chunk[it.i]["review_id"]: it.label.value for it in (resp.parsed or []) if 0 <= it.i < len(chunk)}
+        except Exception as e:  # 일시적 오류만 재시도, 끝내 실패하면 그 묶음은 누락으로 남겨 다음 실행에서 다시 시도
+            print(f"  재시도 {attempt + 1}: {type(e).__name__}: {str(e)[:80]}")
+            time.sleep(2 ** attempt * 5)
+    return {}
+
+
+def classify(client, rows, batch, workers=1, on_progress=None):
     out = {}
-    for start in range(0, len(rows), batch):
-        chunk = rows[start:start + batch]
-        # 32자 review_id 대신 묶음 안 번호를 보내 입력·출력 토큰을 줄인다
-        payload = pd.DataFrame(chunk)[["title", "message"]].rename_axis("i").reset_index().to_json(orient="records", force_ascii=False)
-        for attempt in range(3):
-            try:
-                resp = client.models.generate_content(
-                    model=MODEL,
-                    contents=PROMPT + "\n리뷰 목록(JSON):\n" + payload,
-                    config={"response_mime_type": "application/json", "response_schema": list[Item], "temperature": 0},
-                )
-                out.update({chunk[it.i]["review_id"]: it.label.value for it in (resp.parsed or []) if 0 <= it.i < len(chunk)})
-                break
-            except Exception as e:  # 일시적 오류만 재시도, 3번 실패하면 그 묶음은 누락으로 남긴다
-                print(f"  재시도 {attempt + 1}: {type(e).__name__}")
-                time.sleep(2 ** attempt * 5)
-        print(f"{min(start + batch, len(rows))}/{len(rows)}")
+    chunks = [rows[s:s + batch] for s in range(0, len(rows), batch)]
+    with ThreadPoolExecutor(workers) as pool:
+        for n, labels in enumerate(pool.map(lambda c: classify_chunk(client, c), chunks), 1):
+            out.update(labels)
+            if n % 20 == 0 or n == len(chunks):
+                print(f"{n}/{len(chunks)} 묶음, 토큰 입력 {TOKENS['input']:,} 출력 {TOKENS['output']:,}", flush=True)
+                if on_progress:
+                    on_progress(out)
     return out
 
 
@@ -79,6 +94,7 @@ def main():
     ap.add_argument("--all", action="store_true", help="본문 있는 전체 리뷰 분류 (기본: 정답 표본 200건)")
     ap.add_argument("--set", default="sample", help="정답 표본 이름: sample | holdout | holdout2")
     ap.add_argument("--batch", type=int, default=50)
+    ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
 
     load_dotenv(ROOT / ".env")
@@ -96,13 +112,26 @@ def main():
         rows = pd.read_csv(gold, dtype=str, keep_default_na=False).to_dict("records")
         out_path = ROOT / f"data/labels/llm_{args.set}.csv"
 
-    labels = classify(client, rows, args.batch)
-    result = pd.DataFrame({"review_id": [r["review_id"] for r in rows]})
-    result["llm_label"] = result["review_id"].map(labels)
+    done = {}
+    if args.all and out_path.exists():
+        # 이어서 하기: 이미 분류된 리뷰는 건너뛴다
+        prev = pd.read_parquet(out_path).dropna(subset=["llm_label"])
+        done = dict(zip(prev["review_id"], prev["llm_label"]))
+        print(f"이전 결과 {len(done):,}건 재사용")
+
+    def save(labels):
+        result = pd.DataFrame({"review_id": [r["review_id"] for r in rows]})
+        result["llm_label"] = result["review_id"].map({**done, **labels})
+        result["model"] = MODEL
+        (result.to_parquet if out_path.suffix == ".parquet" else result.to_csv)(out_path, index=False)
+        return result
+
+    todo = [r for r in rows if r["review_id"] not in done]
+    labels = classify(client, todo, args.batch, args.workers, on_progress=save if args.all else None)
+    result = save(labels)
     missing = result["llm_label"].isna().sum()
-    result["model"] = MODEL
-    (result.to_parquet if out_path.suffix == ".parquet" else result.to_csv)(out_path, index=False)
     print(f"{len(result) - missing}/{len(result)}건 분류, 누락 {missing}건 → {out_path}")
+    print(f"이번 실행 토큰: 입력 {TOKENS['input']:,} / 출력(생각 포함) {TOKENS['output']:,}")
 
 
 if __name__ == "__main__":
