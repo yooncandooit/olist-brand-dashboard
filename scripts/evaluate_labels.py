@@ -1,15 +1,17 @@
 # /// script
 # dependencies = ["pandas>=2"]
 # ///
+import sys
 from pathlib import Path
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 ORDER = ["not_delivered", "wrong_item", "damaged", "late", "quality", "service", "other", "none"]
+HOLDOUT = "--holdout" in sys.argv
 
-gold = pd.read_csv(ROOT / "data/labels/gold.csv", dtype=str, keep_default_na=False)
-pred = pd.read_csv(ROOT / "data/labels/llm_sample.csv", dtype=str, keep_default_na=False)
+gold = pd.read_csv(ROOT / f"data/labels/{'holdout_gold' if HOLDOUT else 'gold'}.csv", dtype=str, keep_default_na=False)
+pred = pd.read_csv(ROOT / f"data/labels/llm_{'holdout' if HOLDOUT else 'sample'}.csv", dtype=str, keep_default_na=False)
 df = gold.merge(pred, on="review_id", validate="one_to_one")
 assert len(df) == len(gold), "정답과 예측의 리뷰가 다름"
 
@@ -32,5 +34,6 @@ print("\n혼동표 (행=정답, 열=LLM)")
 print(pd.crosstab(df["label"], df["llm_label"]).reindex(index=ORDER, columns=ORDER, fill_value=0).to_string())
 
 wrong = df[df["label"] != df["llm_label"]]
-wrong[["review_id", "label", "llm_label", "translation_ko"]].to_csv(ROOT / "data/labels/disagreements.csv", index=False)
-print(f"\n불일치 {len(wrong)}건 → data/labels/disagreements.csv")
+out = f"data/labels/disagreements{'_holdout' if HOLDOUT else ''}.csv"
+wrong[["review_id", "label", "llm_label", "translation_ko"]].to_csv(ROOT / out, index=False)
+print(f"\n불일치 {len(wrong)}건 → {out}")

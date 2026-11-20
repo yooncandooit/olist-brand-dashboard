@@ -2,6 +2,7 @@
 # dependencies = ["google-genai>=1.0", "pandas>=2", "python-dotenv>=1.0", "pydantic>=2"]
 # ///
 import os
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -10,7 +11,7 @@ from google import genai
 from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[1]
-FILE = ROOT / "data/labels/sample.csv"
+FILE = ROOT / ("data/labels/holdout.csv" if "--holdout" in sys.argv else "data/labels/sample.csv")
 MODEL = os.getenv("TRANSLATE_MODEL", "gemini-3.5-flash")
 BATCH = 25
 

@@ -76,6 +76,7 @@ def classify(client, rows, batch):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true", help="본문 있는 전체 리뷰 분류 (기본: 정답 표본 200건)")
+    ap.add_argument("--holdout", action="store_true", help="지시문을 만들 때 보지 않은 홀드아웃 50건 분류")
     ap.add_argument("--batch", type=int, default=50)
     args = ap.parse_args()
 
@@ -90,8 +91,10 @@ def main():
         """).df().to_dict("records")
         out_path = ROOT / "data/review_labels.parquet"
     else:
-        rows = pd.read_csv(ROOT / "data/labels/gold.csv", dtype=str, keep_default_na=False).to_dict("records")
-        out_path = ROOT / "data/labels/llm_sample.csv"
+        name = "holdout" if args.holdout else "sample"
+        gold = ROOT / f"data/labels/{'holdout_gold' if args.holdout else 'gold'}.csv"
+        rows = pd.read_csv(gold, dtype=str, keep_default_na=False).to_dict("records")
+        out_path = ROOT / f"data/labels/llm_{name}.csv"
 
     labels = classify(client, rows, args.batch)
     result = pd.DataFrame({"review_id": [r["review_id"] for r in rows]})
