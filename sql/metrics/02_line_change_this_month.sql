@@ -9,7 +9,7 @@ monthly as (
         avg(case when is_late then 1.0 else 0 end) filter (where delivered_at is not null) as late_rate,
         avg(review_score) as avg_score
     from orders
-    where order_status not in ('canceled', 'unavailable')
+    where order_status not in ('canceled', 'unavailable') and brand_line is not null
     group by 1, 2
 )
 select

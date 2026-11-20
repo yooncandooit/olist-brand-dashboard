@@ -7,7 +7,7 @@ select
     round(100 * avg(case when is_late then 1.0 else 0 end) filter (where delivered_at is not null), 1) as late_rate_pct,
     round(avg(review_score)::numeric, 2) as avg_score
 from orders
-where order_status not in ('canceled', 'unavailable')
+where order_status not in ('canceled', 'unavailable') and brand_line is not null
   and purchased_at >= date '2017-01-01'
   and purchased_at < date '2018-09-01'
 group by 1, 2
