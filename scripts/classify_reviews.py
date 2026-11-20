@@ -27,11 +27,12 @@ PROMPT = """브라질 쇼핑몰의 포르투갈어 상품 리뷰를 읽고, 각 
 - quality: 맞는 상품을 받았지만 품질·재질·효과가 기대 이하, 사진보다 못함, 쓰다가 망가짐.
 - service: 판매자·플랫폼·배송업체의 응대나 처리 불만 (연락 안 됨, 환불·교환 지연, 주문 자동 취소, 재고 없음 통보, 상담 안내와 다름, 배송원이 방문하지 않고 부재 처리).
 - other: 위에 없는 불만 (포장, 가격, 배송비, 직접 수령해야 함, 설명서, 설치, 추적 정보, 사이트 문제).
-- none: 칭찬이거나 중립, 불만 없음.
+- none: 칭찬이거나 중립, 불만 없음. 전체적으로 만족을 표현하고 불만이 가벼운 아쉬움뿐이면 none
+  (예: "좀 걸렸지만 잘 도착해서 만족", "좋은데 설명서가 아쉬움", "추적 업데이트는 늦었지만 기한 내 도착").
+  단, 만족을 표현해도 미배송·오배송·파손이 있으면 해당 유형을 고르세요.
 
 여러 불만이 섞이면 이 순서로 앞선 것을 고르세요:
 not_delivered > wrong_item > damaged > late > quality > service > other
-칭찬과 함께 작은 불만이 있으면 불만 쪽을 고르세요.
 """
 
 
@@ -76,7 +77,7 @@ def classify(client, rows, batch):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true", help="본문 있는 전체 리뷰 분류 (기본: 정답 표본 200건)")
-    ap.add_argument("--holdout", action="store_true", help="지시문을 만들 때 보지 않은 홀드아웃 50건 분류")
+    ap.add_argument("--set", default="sample", help="정답 표본 이름: sample | holdout | holdout2")
     ap.add_argument("--batch", type=int, default=50)
     args = ap.parse_args()
 
@@ -91,10 +92,9 @@ def main():
         """).df().to_dict("records")
         out_path = ROOT / "data/review_labels.parquet"
     else:
-        name = "holdout" if args.holdout else "sample"
-        gold = ROOT / f"data/labels/{'holdout_gold' if args.holdout else 'gold'}.csv"
+        gold = ROOT / f"data/labels/{'gold' if args.set == 'sample' else args.set + '_gold'}.csv"
         rows = pd.read_csv(gold, dtype=str, keep_default_na=False).to_dict("records")
-        out_path = ROOT / f"data/labels/llm_{name}.csv"
+        out_path = ROOT / f"data/labels/llm_{args.set}.csv"
 
     labels = classify(client, rows, args.batch)
     result = pd.DataFrame({"review_id": [r["review_id"] for r in rows]})

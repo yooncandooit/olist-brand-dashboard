@@ -11,7 +11,7 @@ from google import genai
 from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[1]
-FILE = ROOT / ("data/labels/holdout.csv" if "--holdout" in sys.argv else "data/labels/sample.csv")
+FILE = ROOT / f"data/labels/{sys.argv[sys.argv.index('--set') + 1] if '--set' in sys.argv else 'sample'}.csv"
 MODEL = os.getenv("TRANSLATE_MODEL", "gemini-3.5-flash")
 BATCH = 25
 

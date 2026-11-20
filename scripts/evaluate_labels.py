@@ -8,10 +8,10 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 ORDER = ["not_delivered", "wrong_item", "damaged", "late", "quality", "service", "other", "none"]
-HOLDOUT = "--holdout" in sys.argv
+NAME = sys.argv[sys.argv.index("--set") + 1] if "--set" in sys.argv else "sample"
 
-gold = pd.read_csv(ROOT / f"data/labels/{'holdout_gold' if HOLDOUT else 'gold'}.csv", dtype=str, keep_default_na=False)
-pred = pd.read_csv(ROOT / f"data/labels/llm_{'holdout' if HOLDOUT else 'sample'}.csv", dtype=str, keep_default_na=False)
+gold = pd.read_csv(ROOT / f"data/labels/{'gold' if NAME == 'sample' else NAME + '_gold'}.csv", dtype=str, keep_default_na=False)
+pred = pd.read_csv(ROOT / f"data/labels/llm_{NAME}.csv", dtype=str, keep_default_na=False)
 df = gold.merge(pred, on="review_id", validate="one_to_one")
 assert len(df) == len(gold), "정답과 예측의 리뷰가 다름"
 
@@ -34,6 +34,6 @@ print("\n혼동표 (행=정답, 열=LLM)")
 print(pd.crosstab(df["label"], df["llm_label"]).reindex(index=ORDER, columns=ORDER, fill_value=0).to_string())
 
 wrong = df[df["label"] != df["llm_label"]]
-out = f"data/labels/disagreements{'_holdout' if HOLDOUT else ''}.csv"
+out = f"data/labels/disagreements{'' if NAME == 'sample' else '_' + NAME}.csv"
 wrong[["review_id", "label", "llm_label", "translation_ko"]].to_csv(ROOT / out, index=False)
 print(f"\n불일치 {len(wrong)}건 → {out}")
