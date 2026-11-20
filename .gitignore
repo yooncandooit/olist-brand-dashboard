@@ -6,3 +6,8 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 .DS_Store
+data/labels/sample.csv
+data/labels/holdout.csv
+data/labels/holdout2.csv
+data/labels/llm_sample_v1*.csv
+data/review_labels.parquet

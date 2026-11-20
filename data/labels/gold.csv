@@ -1,0 +1,243 @@
+review_id,order_id,title,message,translation_ko,label,note,draft_label
+1773b164943bd1c84cc7aceaf966b304,a00afe395584af6a6a6fcddd256c8c7f,,"Comprei uma arara de roupas e quando eu acompanho o pedido fala q foi entregue dia 11, mas eu ainda não recebi","행거를 구매했는데 배송 조회를 해보니 11일에 배송 완료되었다고 나오지만, 저는 아직 받지 못했습니다.",not_delivered,,not_delivered
+2a4ac3b21541664489d4cf92662ea612,66e7b21711a5ac0d6b6a5f60e4c79a75,,"um simples produto, encontrado em qualquer esquina, já se passaram 30 dias e não foi entregue","길거리 어디서나 볼 수 있는 흔한 제품인데, 30일이 지났는데도 배송되지 않았습니다.",not_delivered,,not_delivered
+f0274c26b4c9bd25f8f94aa12ebef443,a4186d9eb0c08c0618614b111418707a,,"produto ótimo, chegou antes do prazo. ",훌륭한 제품입니다. 예정일보다 일찍 도착했어요.,none,,none
+651af7d2040d3faa889a767dae4a9992,dced68d765c92476f957de16fe116ecc,Alerta,A embalagem veio violada,[경고] 포장이 훼손되어 왔습니다.,other,,other
+ee063d2c966045fb4ae9e943246478b6,321d9198cb35a37dd55176b905614311,,"Quanto à entrega do produto tudo certo, apenas achei o produto de material muito fraco.","제품 배송은 다 좋았는데, 제품 재질이 너무 약하다고 느꼈습니다.",quality,,quality
+4c191ff2413021a84a65007584945c25,339b54eda2ad9b5d63a171c9aaae1ca1,,"Boa tarde! 
+Recebi as outras duas calculadoras dois dias depois, tudo ok. 
+Obrigado. ",좋은 오후입니다! 나머지 계산기 두 대는 이틀 뒤에 잘 받았습니다. 이상 없습니다. 감사합니다.,none,,none
+c51c6bc140bde6714a903fc2f95b2e9e,ee07e83c0d2cc891e7ff4f5472475ffc,Entregaram somente uma un,Entre somente uma unidade do spray quando foi comprado é pago duas unidades. Na nota fiscal constam duas unidades. Preciso ser ressarcido do valor referente a 1 unidade do spray.,[1개만 배송됨] 스프레이 2개를 구매하고 결제했는데 1개만 배송되었습니다. 영수증에는 2개로 나와 있습니다. 스프레이 1개 분량의 금액을 환불받아야 합니다.,not_delivered,,not_delivered
+6010f9b986dbef9ff3bac7f69c09a445,40237bfdaa849b45bb6dc75be63c3abf,,Estou esperando meu produto que não chega está atrasado e não consigo falar com responsável...,제품이 오지 않아서 기다리는 중인데 배송이 지연되고 있고 담당자와 연락도 안 되네요...,not_delivered,,not_delivered
+b81f9612ec6c908a3e5db265398e5863,76931aa364051d5d57f6a23aa352956a,,"COMPREI 04, MAS SO RECEBI 02",4개를 구매했는데 2개만 받았습니다.,not_delivered,,not_delivered
+f67200897bebcf89fd62b89e12fc0ba8,104d88e666e2ec697eee4ce419862e5a,Recebi o produto errado,"Recebi um produto da mesma marca, porém inferior ao que eu havia comprado, sem aviso algum do fornecedor.","[잘못된 상품을 받았습니다] 동일한 브랜드 제품을 받았지만, 판매자의 아무런 안내도 없이 제가 구매한 것보다 하위 제품이 왔습니다.",wrong_item,,wrong_item
+527a27581cf0ad4806258bee68dcd760,dee8120a06a4934ccefda2f44a63a2ff,,"Devido a variedade da linha de produtos e opções (aparador pelos da Philips), a loja poderia oferecer informações completas e esclarecedoras, sendo possível comparar e ter ideia de qual modelo vem o q","제품 라인업과 옵션(필립스 트리머)이 다양하므로, 매장에서 비교해보고 어떤 모델에 무엇이 들어있는지 파악할 수 있도록 상세하고 명확한 정보를 제공해주면 좋겠습니다.",other,,other
+a58e01a5e6c0f9de9a527a6b9f730e39,b483e46d6e6756224ac7bfebadf91e15,,"Compra excelente! Produto lindo, de ótima qualidade e entrega antes do prazo. Muito satisfeita.",훌륭한 구매였습니다! 제품도 예쁘고 품질도 아주 좋으며 예정보다 일찍 배송되었습니다. 매우 만족합니다.,none,,none
+62312ca72fbfc46b6533069edf9dec0c,a1cc6e60e142d31a699056328d83cf82,,Ainda está no prazo; porém não recebi ,"아직 배송 기한 내이긴 하지만, 아직 받지 못했습니다.",none,,not_delivered
+e34be04aa616fa96044271b98fd97486,525e92612e912b7ee6e24ae17bb4a79f,super recomendavel,gostei muito sempre vou comprar nesta loja,[강력 추천] 정말 마음에 들고 앞으로도 항상 이 매장에서 구매할 것입니다.,none,,none
+42fb7adaf55df6fa1f17e848b6617605,afecb6cd077fed8f38144c9a1676493d,,Sabor do produto é ruim e me deu gases depois de tomar a quantidade recomendada. Faço uso de Whey desde o ano passado e essa foi a primeira vez que um produto me causa mal estar.,제품 맛이 없고 권장량을 섭취한 후 가스가 찼습니다. 작년부터 유청 단백질(Whey)을 먹어왔는데 제품 때문에 속이 안 좋아진 것은 이번이 처음입니다.,quality,,quality
+4347e18eb10b75bf2933a3949036aa2c,9024a48543f0247467a77a9208311c07,,"A compra foi tranquila, como sempre!
+",구매 과정은 늘 그렇듯 원활했습니다!,none,,none
+18d7c77edfc7d11c3b90274541ae793c,3c31094fbd7da6168cc190beedf23888,,"Entrega no prazo ,produto correto falta só mais atualizações de informações de local no transporte.","제때 배송되었고 올바른 제품이 왔는데, 운송 중 위치 정보 업데이트가 더 자주 되면 좋겠습니다.",none,"기준 변경(11-20): other → none, 만족 + 가벼운 아쉬움",other
+b862141e62ede6da3cb894b414ec715a,53bf51495103abe64e330f5360456ca0,,"Achei que a corda do pescoço fosse mais grossa, pelas imagens, mas ela é bem fina.
+Também a ponta da flecha tem um formato côncavo, atrás dela é tipo um buraco. Nas imagens não mostravam isso. ",사진으로 봤을 때는 목걸이 끈이 더 두꺼울 줄 알았는데 실제로는 많이 얇네요. 그리고 화살촉 뒤쪽이 오목한 굴뚝 형태로 파여 있습니다. 사진에서는 그런 모습이 보이지 않았어요.,wrong_item,,wrong_item
+bcf537c079d52558d8dabd13ebb4adf8,6f0e01ac8a1a17a76326cb043d90412a,,o produto veio trocado e não me deram retorno.,제품이 잘못 배송되었는데 아무런 회신을 받지 못했습니다.,wrong_item,,wrong_item
+92fc88d99622e08c0975b8649358ff0e,10482cea058f80e06b62b933eba72928,,Achei de péssima qualidade,품질이 최악이라고 생각합니다.,quality,,quality
+c6ded88e64c168b5ca7984f318fb159d,46e2c9316a4e671b4b4ffb25154c28c5,RECOMENDO,Recebi o produto faltando 02 (duas) luminárias,[추천합니다] 조명등 2개가 누락된 상태로 제품을 받았습니다.,not_delivered,,not_delivered
+848ae7b624902811f3d843b880a114db,ccf27ea35dc842ef81bc07ec33164b56,Muito bom,"Entrega no tempo previsto,tudo conforme combinado.","[매우 좋음] 예정된 시간에 배송되었고, 모든 것이 약속대로 잘 진행되었습니다.",none,,none
+d9bbe2b4c8a48cf97bf2b9d404dae2f7,4c7ced0f699389f760f6bee7e99f7b35,,"ESTA FALTANDO O JOGO DA ROUPA DE CAMA POIS SO RECEBIAS DUAS FRONHAS AVULSAS, ONDE ESTA O RESTANTE DOE MINHA COMPRA?",낱개 베개 커버 2개만 받아서 침구 세트가 빠져 있습니다. 제가 구매한 나머지 상품은 어디 있나요?,not_delivered,,not_delivered
+87cfb942aa1e62ab29652ec10a14fd5d,47aa1d8d4f3edcd905a4ec406c3b5ab8,Não recebi o produto,"Além de não receber o produto, não tive resposta sobre o mesmo.",[제품을 받지 못했습니다] 제품을 받지 못했을 뿐만 아니라 그에 대한 답변도 듣지 못했습니다.,not_delivered,,not_delivered
+d91208aecc05cd123f48d5598b5d84d5,08d61eb463e165c095e7de595a773d90,,prazo longo demais e ainda não chegou.....,배송 기간이 너무 긴데 아직도 도착하지 않았습니다.....,not_delivered,,not_delivered
+334bed8884f21b79fca0946a85c88256,2c9c2c96702997c879d75f927b76165e,,NAO ENTENDO PORQUE CANCELOU O MEU PRODUTO,왜 제 상품을 취소했는지 이해가 안 가네요,service,,service
+e917826733c43187b85a0339f7dd24a3,ecadc79d371003a0a6c4b52b2fc91c96,,"O produto é muito bom, mas as alças não travam no local de ajuste de altura, de modo que a alça fica descendo. ","제품은 매우 좋지만, 끈 조절 부위가 고정되지 않아 끈이 자꾸 내려옵니다.",quality,,quality
+138eb76f28aa88a0322a4aa2c4406550,7e6b55f6388682bf51a05d8f13c2d466,,"Muito ruim, depois de quase um mês esperando o produto o pedido foi cancelado automaticamente, tendo inclusive a agencia bancaria aprovado o pagamento da primeira parcela. Aguardo reembolso! ",정말 별로네요. 제품을 한 달 가까이 기다린 후에 주문이 자동으로 취소되었습니다. 은행에서 첫 회차 결제까지 승인했는데 말이죠. 환불을 기다립니다!,service,,not_delivered
+56647f8fbe7430f42719c0510d99e636,21a00b08cbeb5716bbb66105e3dbd850,Produto trocado,"Trocaram meu produto, me enviaram o produto de outra pessoa.",[잘못 배송된 상품] 제 상품이 바뀌었어요. 다른 사람의 상품을 보냈네요.,wrong_item,,wrong_item
+240a4b356c64afdb9477234a185373cb,7f5e0af4864278a71b1c273b11dfc090,Bom,"Apesar do produto chegar dentro do prazo, demorou bastante.","[좋음] 상품이 기한 내에 도착하긴 했지만, 시간이 제법 오래 걸렸습니다.",none,"기준 변경(11-20): late → none, 만족 + 가벼운 아쉬움",late
+705486b5ef569480754a279ac79ef981,b3355f7dd6280519c31a73e7819523ea,Mochila mulher maravilha,Excelente,[원더우먼 백팩] 훌륭합니다,none,,none
+6f885e2fd69412264d9e74e805175d53,108e1d5b7a25ff07b49e500b1c7ae4b0,,"Recebi bem rápido, porém veio outro produto, e não o que eu pedi, o modelo veio diferente, a cor, veio uma capinha que não tem zíper, enfim, não recomendo. ",매우 빠르게 받았지만 제가 주문한 제품이 아닌 다른 제품이 왔습니다. 모델도 다르고 색상도 다르고 지퍼가 없는 파우치가 왔네요. 아무튼 추천하지 않습니다.,wrong_item,,wrong_item
+75c9523b09b95ee092dccb09fa9ae702,98771387311d5662831d6b31e5804bb6,,"Tudo certo.Eu pensei q o tecido seria mais groço achei o tecido muito fino
+..",다 괜찮습니다. 원단이 더 두꺼울 줄 알았는데 너무 얇네요..,quality,,quality
+add0cdfb101e5421be9e747586949b93,8136bf2406388feb89749d0801840cbc,,"Foi entregue na data,só acho que a taxa de entrega poderia ser mais em conta.
+",제날짜에 배송되었습니다. 배송비가 좀 더 저렴하면 좋겠네요.,none,"기준 변경(11-20): other → none, 만족 + 가벼운 아쉬움",other
+69ecc8ba0cd7385c39dce0ded27e4031,9423ec5aa2843d66ab1e34407ecb9b74,,Entrega rapida. Produto lindo. Mal vejo a hora de instalar. ,빠른 배송. 예쁜 제품. 빨리 설치하고 싶네요.,none,,none
+438f74ecb04b92af5764f6e4524abba8,75d3527e66e8fc1d5f941e849c0de41f,,Produto entregue antes do prazo informado.,안내된 기한보다 일찍 제품이 배송되었습니다.,none,,none
+7a0ee94e699a7dcd25b2e982c92bc16b,011fcb4fabb3e142579ad63472b11227,,"Dor de cabeça para pegar o produto.pos a transportadora repassou para os Correios .e não tenho o protocolo dos correios para saber aond e estar.em que local eu teria de retirar
+
+","제품 받느라 머리가 아팠습니다. 배송업체가 우체국으로 넘겼는데, 어디에 있는지 어느 장소에서 수령해야 하는지 알 수 있는 우체국 추적 번호가 없네요.",other,,other
+e3f6e66766a090900c55da5adf122cd0,30b0387ec944061d4b677460b14309f0,,Produto excelente ,훌륭한 제품,none,,none
+b81386f4a1a025189712a50380b6d92f,d4cc7ecf339a0fb8549f1227d0b29de9,,mas esta demorando muito desta vez.,하지만 이번에는 시간이 너무 오래 걸리네요.,late,,late
+211600709625ca0053fc9dbaa2ab2cc0,1df2775799eecdf9dd85024255c611b7,,Gostaria do meu dinheiro de volta. Estou chateada pelo atendimento e por não terem me dado nenhuma solução quanto a entrega. ,환불받고 싶습니다. 고객 응대도 그렇고 배송에 대해 아무런 해결책도 주지 않아서 속상합니다.,service,,service
+bca11b6215446d433e2075b8a8034794,6c145f7b5ab27b741ba7b277df44237e,,"Recebi o produto com muita agilidade e transparência. Chegou até antes do que eu esperava, para minha maior satisfação.",매우 신속하고 투명하게 제품을 받았습니다. 예상보다 일찍 도착해서 더욱 만족스럽습니다.,none,,none
+757bf893f3f15458de11786cdc0a6588,8f6d8ee78537f5977e5b70a12761403b,,"A atendente do baratheon, por telefone, nos informou durante a compra que o kit seria com 5 refis.",바라테온 전화 상담원이 구매 당시 세트에 리필 5개가 포함된다고 안내했습니다.,service,,other
+13e2498580f7828386917cf4e6395a3e,9e8bf3ebc81cc29ee6e934d95370e5bc,,Muito bom os produtos e foi entregs bem antes do prazo ,제품이 아주 좋고 배송도 예정보다 훨씬 일찍 왔습니다,none,,none
+9183634de55bb0f2ffa5a9146b253bbc,3388b4784580beada8469d15e88c0efa,,Recebi o produto no prazo mas solicitei o cancelamento pois a mercadoria veio com defeito. ,기한 내에 제품을 받았지만 상품에 결함이 있어 취소를 요청했습니다.,damaged,,damaged
+e18f98f73c2dd3f5a62b083a701ff542,1631521110aac3da4983314a2ae78ba2,Bom,Ótimo produto,[좋음] 훌륭한 제품,none,,none
+fc87e625e7b3d55ef03985ca8f4f6281,dbe8ecd957db3aaa6a15609223afe9a6,,Recebi antes do esperado,예상보다 일찍 받았습니다,none,,none
+95918fb5d4aae9a0a6ffe306da8380ed,43443d5fff4b94d98df1ad41af13d302,,"Comprei 03 jogos, só foi enviado 01",3세트를 구매했는데 1세트만 배송되었습니다,not_delivered,,not_delivered
+1df31ad0756f0b82f451691c03e11c05,4ca8a781d1f4b13e966bf35cdc333f56,,"O jogo é aparentemente é bom.. só tive q fazer os arremates,(muita linha solta) mas as costuras parecem ser resistentes.... ","세트는 보기에 괜찮아 보입니다.. 직접 실밥 정리만 해야 했지만(풀린 실이 많음), 박음질은 튼튼해 보이네요....",none,"기준 변경(11-20): quality → none, 만족 + 가벼운 아쉬움",quality
+6b4d628a9fc41d826198196bf13a17a1,ede7a83eecd35db0e8db274811529d98,,"Ainda não recebi o pedido, não sei garantir se recomendaria essa loja","아직 주문건을 받지 못해서, 이 상점을 추천할 수 있을지 장담하기 어렵네요",not_delivered,,not_delivered
+0d9770bd211f24e77454717efc13d6bc,649b01370e30b79f0df619bf8ebc9201,Não Recebi o produto. ,"Não posso avaliar porque NÃO RECEBI O PRODUTO.
+GOSTARIA DE SABER PRA QUEM FOI ENTREGUE SE EU MORO SOZINHA?
+Aguardo solução para o problema.",[제품을 받지 못함] 제품을 받지 못해서 평가할 수 없습니다. 혼자 사는데 누구에게 배송되었다는 건지 알고 싶네요. 문제 해결을 기다립니다.,not_delivered,,not_delivered
+f9c23fdf8f8a749d0e7e9bdc0e20245a,d53539c07b0e0bb28c0468574526dc88,ATRASO NA ENTREGA,"COMO DAR MINHA OPINIÃO?????
+NÃO RECEBI O PRODUTO ISSO JÁ É UMA MANEIRA DE SABER QUE ESTOU TOTALMENTE INSATISFEITA E IRRITADA.
+QUERO SABER QUAL SERÁ A PROVIDÊNCIA???? ","[제목] 배송 지연
+제 의견을 어떻게 남기라는 건가요????? 제품을 받지 못했습니다. 이것만으로도 제가 완전히 불만족스럽고 화가 났다는 걸 알 수 있겠네요. 어떤 조치를 취해주실 건지 알고 싶습니다????",not_delivered,,not_delivered
+0b42044a79530681be4f652b385af2e0,0bedd120ca5fc643805cd124f8805a86,Transportadora Merda,"A loja escolheu os correios como transportadora. Paguei frete pelo produto, pra o carteiro não ir ao local e colocar no sistema que foi e não tinha ninguém. Achei ridículo isso! ","[제목] 형편없는 배송업체
+상점에서 배송업체로 우체국(correios)을 선택했네요. 제품 배송비를 지불했는데, 우체부가 방문하지도 않고 사람이 없었다고 시스템에 입력해 버렸습니다. 정말 황당하네요!",service,,not_delivered
+92b6a323abfe9cb2dbcdf31b46d05919,dcfb709b0757c7e96301c882821adb2c,,"Super recomendo, vocês estão de parabéns, ótimo trabalho! Obrigada....","적극 추천합니다, 정말 훌륭해요, 수고 많으셨습니다! 감사합니다....",none,,none
+ed19d7f5da6c2c6d4d79f4ec2425f63f,02f751c4c2fc8ca376b65c8847b65f4d,,produto entregue totalmente diferente do comprado,구매한 것과 전혀 다른 제품이 배송되었습니다.,wrong_item,,wrong_item
+9fac58b91b3d68c1e6d3e66bd5d8ec12,5661334c9510e077f8dabbc4732f75a5,,Entregou antes do prazo muito bom. ,예정보다 일찍 배송되었어요. 아주 좋습니다.,none,,none
+f48b51510b24041990bd99257613b2b4,957835fcdd687e80443310e35eb113b9,Otima,Muito Agel com a entrega obrigado,"[제목] 아주 좋아요
+배송이 매우 빠릅니다. 감사합니다.",none,,none
+84cabc30f97a349b59e80c6f4a782977,85753864d88f4986b209b6e2b035fd3b,,Não recebi o produto.,제품을 받지 못했습니다.,not_delivered,,not_delivered
+8cd44fff71d4d748c368b5458409744c,68a903e76c9eb6216932113b01e811af,,Produto veio com defeito. Mandei email solicitando a devolução do produto e a lannister me pediu para que eu entrasse em contato com o lojista. Fiz isto mas o lojista nao respondeu.,제품에 결함이 있어 왔습니다. 반품 요청 이메일을 보냈더니 lannister에서 판매자에게 직접 연락하라고 하더군요. 그렇게 했지만 판매자는 답장이 없었습니다.,damaged,불량 + 반품 응대 없음,damaged
+344f357394de6a300fa5a865db21c668,042e247be09aeae88a74e35766aa03ca,,O produto não está entre os melhores pois o preço ainda vai mais comprei dois produtos iguais pelo msm é tive que pagar dois fretes sendo que chegaram juntos absurdo,가격 대비 최고의 제품은 아닙니다. 게다가 같은 제품 두 개를 한 번에 주문했음에도 배송비를 각각 내야 했습니다. 같이 도착했는데도 말이죠. 말도 안 됩니다.,other,가격·배송비 불만,other
+929305a0c44b0759daab8174e7ff4aba,b85a7527aeed7648354efec94c8db7fd,,"O relógio é um pouco pequeno, mas é bem bonito e de ótima qualidade... Adorei minha compra!",시계가 약간 작긴 하지만 아주 예쁘고 품질도 훌륭합니다... 구매하길 잘했어요!,none,"기준 변경(11-20): quality → none, 만족 + 가벼운 아쉬움",quality
+401bb2107937f988b19d6e776abeb259,8bf34e270470d172db01882f498e9162,,Houve avaria na embalagem. O produto foi para outro destino antes deste. A foto do produto não confere com o que recebi. O produto parece funcionar. Ainda não encontrei um aplicativo para testar,"포장이 손상되어 왔습니다. 제품이 여기 오기 전에 다른 곳으로 먼저 배송되었더군요. 제품 사진이 제가 받은 것과 다릅니다. 작동은 하는 것 같은데, 테스트할 앱을 아직 찾지 못했습니다.",wrong_item,,wrong_item
+4426f6762730a873057bacbfd116c778,ca2bfe1c1e0ec49a98d9e9f94a39c06d,,Meu pedido foi cactinea 500mg original e não foi o que recebi...,제가 주문한 것은 칵티네아(cactinea) 500mg 정품이었는데 받은 건 다른 것이었습니다...,wrong_item,,wrong_item
+1792487140e8675d2032c3dac5010ffb,b61ef53b312800422111b08cd1619498,,"Produto frágil, veio lascado e acabou de quebrar Na primeira tentativa de uso.","제품이 약해서 이가 나간 상태로 왔고, 첫 사용 시도에 바로 깨져버렸습니다.",damaged,,damaged
+e2ddeb0f799473b3f78f890261463ce8,e41e7842fa15d821ce598a8b80915cd8,Otimo,"Chegou bem antes da data, satisfeita","[제목] 아주 좋아요
+예정일보다 훨씬 일찍 도착했어요, 만족합니다.",none,,none
+44f930f138043d814e3e209036b2a896,82e7b31d30a79ed1b15ef4949fbf6358,recomendo,"Bom produto, macio e quentinho","[제목] 추천합니다
+좋은 제품이고 부드럽고 따뜻합니다.",none,,none
+3310345582c65826f31d3c331aab7a11,f3a9533be7d4d89807905327d3d9a90f,crítica,as toalhas são ásperas e fininhas. Bela propaganda enganosa,"[제목] 비판
+수건이 거칠고 너무 얇습니다. 멋진 과장 광고네요.",quality,,quality
+d405fc476590ffd955dccfd2d7f3f8ae,7644d739e2f3576f4badf052556d99a2,,"Otima qualidade 
+Cumpre com o prazo ","아주 좋은 품질
+기한을 잘 지킵니다.",none,,none
+0fbe6b90157ed1aad818395af65e8b61,eb9236a155ca9a3bb5059cdb8e167724,,Chegou conforme anúncio.,광고대로 잘 도착했습니다.,none,,none
+0ffae99e57188428340c206afb957a1c,0a0090ae69392fa38ee742006f8c0a90,,Marca como entregue 2 produtos....mas na realidade recebi apenas 1....Falta tapete de borboleta,제품 2개가 배송 완료로 표시되어 있지만... 실제로는 1개만 받았습니다... 나비 매트가 누락되었습니다.,not_delivered,,not_delivered
+a8aaa7883888226afe1db1f35612aa0d,16fac761b4906243ece450c7a9179329,,"Mesmo vindo na voltagem diferente da que eu pedi ,eu aida recomendo o site","제가 요청한 것과 다른 전압으로 왔음에도 불구하고, 여전히 이 사이트를 추천합니다.",wrong_item,,wrong_item
+146fa2e334edcf69d767c42b62d411a5,d776bd888cec910433d34b5501ebf2d6,,"O produto é muito inferior ao que demonstra na foto. Parece as fotos do Mc Donald's. na foto um enorme lanche na mesa pequeno.
+lannister deveria analisar os produtos antes de vender.","제품이 사진에 나온 것보다 훨씬 떨어집니다. 맥도날드 사진 같네요. 사진에는 엄청 큰 버거인데 실물은 테이블 위에 작게 있는 것처럼요.
+lannister는 판매하기 전에 제품을 검토해야 합니다.",quality,,wrong_item
+5c9cca5622d8e78c3bf2df2f1ab680df,36ca6c9bcef057ffdfca22de9dd7bcdd,recomendo,"estou esperando meu produto, depois faço a avaliaçao","[제목] 추천합니다
+제품을 기다리는 중입니다. 받고 나서 평가를 작성할게요.",none,,not_delivered
+b10a077c65ccd8cab33e94a06beb13fe,62073ec6b54b8e6322037fc0f3591ad3,,FALTOU CADEIRAS,의자 누락됨,not_delivered,,not_delivered
+83a4feae179836a9552ede6eef305499,e3ca9704b9f6ef0eb0c40f669da0d873,,"Mercadoria nao veio conforme pedido, com certeza erro na hora da conferencia e agora
+Q transtorno","상품이 주문한 대로 오지 않았습니다. 검수할 때 오류가 있었던 것이 분명한데, 이제 어쩌죠.
+정말 번거롭네요.",wrong_item,,wrong_item
+5d55061ec2b76e615d72ade557e73eb3,42db36760e9843077434d0e0eecadc43,Reembolso ,Como faço para obter o reembolso já que não recebi o produto ? Aguardo ,"[제목] 환불
+제품을 받지 못했는데 환불은 어떻게 받나요? 답변 기다립니다.",not_delivered,,not_delivered
+f33cf297a08691c0eee966b6cabff929,3413eb8515318f34dd2984e1b4b301fd,5.0,bom,[5] 좋아요,none,,none
+6fd50484c0d432f5d5f58da6a2598b18,067cdcc9257641b7d0ed7a49a466dd8d,Pelo valor...vale a pena ,"As bolsas chegaram bem antes do prazo, no entanto a bolsa grande veio com pequenas avarias; uma parte está descosturada e o acabamento dentro não estava tão bom quanto o da pequena, que veio perfeita.","[가격 대비... 살 만해요] 가방이 예정일보다 훨씬 일찍 도착했지만, 큰 가방에 약간의 하자가 있었습니다. 한쪽 봉제가 풀려 있었고 안쪽 마감 처리도 완벽하게 도착한 작은 가방만큼 좋지 않았습니다.",damaged,,damaged
+3f71623468cedc568c2617cb57e324bc,c993fbf631d32622efbe959e03fa636c,Gostei ,"Dentro do anunciado, produto e entrega com qualidade.",[마음에 들어요] 안내된 대로 제품과 배송 모두 품질이 좋습니다.,none,,none
+904ef5dec8f1fd936b1d1e6ca050542c,8225d8c9d91972ec1fbddf159ec4cd7c,,O produto ainda não foi entregue,제품이 아직 배송되지 않았습니다,not_delivered,,not_delivered
+33579fb110ab697bb8edb233ab7d3098,29760b4b3e268c6ac38bf18c85c89d88,,"Produto totalmente fora das medidas do aparelho, a capa tampa quase todo o leitor de digitais, e a película é tão pequena que nem consigo deixar no aparelho.","기기 치수와 전혀 맞지 않는 제품입니다. 케이스는 지문 인식기를 거의 다 가리고, 필름은 너무 작아서 기기에 붙여둘 수도 없습니다.",wrong_item,,wrong_item
+51c98fdd12aa3e49c65102cd24d4f093,0e2ea0c260680ee673cef326f5fdd088,,amei o produto ,제품이 정말 마음에 듭니다,none,,none
+686eece1abf58531d6f183ce10905c95,151e44f3dd461fe0838b6f59f884749f,,"Não foi entregue o produto 
+",제품이 배송되지 않았습니다,not_delivered,,not_delivered
+0d4c56af896dd6eb9de8edbaa1902d22,ab7c89dc1bf4a1ead9d6ec1ec8968a84,Péssimo,Comprei um produto de uma marca e recebi outro inferior ao que comprei sem falar que me cobraram frete é tive que pegar no correio,[최악입니다] 특정 브랜드 제품을 샀는데 구매한 것보다 못한 다른 제품을 받았습니다. 게다가 배송비까지 청구되었고 우체국에 직접 찾으러 가야 했습니다.,wrong_item,,wrong_item
+94962129a8a433990afee6b59d598fe1,1d93ea147657027165c888212671758c,,Gostei do jogo de toalhas de banho que encomendei só que veio dois jogos dá mesma cor e eu tinha pedido um jogo de cor vinho e outro azul.,"주문한 목욕 타월 세트는 마음에 드는데, 와인색 한 세트와 파란색 한 세트를 주문했건만 같은 색상으로 두 세트가 왔습니다.",wrong_item,,wrong_item
+93c742231df17620eadf882e2a435e60,d3b0d8353eadc4ba7ff0b60f87949a02, recomendo,Bonitinho!,[추천합니다] 귀엽네요!,none,,none
+57b6d8f6eae40440bf2802f255dea707,eb4d645f0a565f91e489a626b9b22334,insatisfeita ,Preciso saber a data que será entregue,[불만족스럽습니다] 언제 배송될지 날짜를 알아야겠습니다,not_delivered,,not_delivered
+b2d5431ac7acdac769552d2728047232,0a2d541ba7c40984543d72b5eb0abcba,,"Ótimo produto, chegou antes do prazo! ","좋은 제품입니다, 예정일보다 일찍 도착했어요!",none,,none
+9df626c40695276dbb1cda100653087c,1a449404ebac257b30cbe56e6500d36f,3.0,produto veio pela metade esta faltando mercadoria,[3] 제품이 절반만 왔습니다. 상품이 누락되었습니다,not_delivered,,not_delivered
+fc1eca0b5f5062443a7224250e3f4dbe,f7a6299376c602638dba07921850c6b8,Recomendo ,"Utilizei no capacete e eliminou o cheiro de suor.
+Compra entregue em 2 dias - muito eficiente quando não utilizado os correios!!!",[추천합니다] 헬멧에 사용했더니 땀 냄새를 없애주었습니다. 2일 만에 배송됨 - 우체국을 이용하지 않을 때 정말 효율적이네요!!!,none,,none
+bc81254a9d6a2b2d890748ad03191369,e876096220cbb869c0fc1b88d1ed0fc2,,"O produto esta estranho já enviei uma reclamação para loja parceira, informando sobre o estado do produto e que na embalagem não consta data de fabricação nem data de validade, 950 gr não é 1 k.","제품이 이상합니다. 제품 상태와 포장에 제조일자나 유통기한이 표기되어 있지 않은 점, 그리고 950g은 1kg이 아니라는 점에 대해 파트너 판매점에 이미 항의글을 보냈습니다.",wrong_item,,wrong_item
+928ab1d5a98774665edfe0ed2d9540ea,5d0ff76eec63f638ec17684c350fd3f2,,Entrega muito rápida!,배송이 매우 빠릅니다!,none,,none
+19af0595fd70818384dafe29191748d7,14282bc70be9bdda515182fb1ce62af4,bom,"muito corretos, mas a minha escilha pelo produto foi errada","[좋음] 판매자는 매우 정확하고 확실하지만, 제가 제품 선택을 잘못했습니다",none,,none
+be451cfc73dd2938dc4b3c158158cd7f,c9e99f4780a721d1f0b532ca7f1c00d5,,"Serviço executado com sucesso, excelente","서비스가 성공적으로 이뤄졌습니다, 훌륭해요",none,,none
+ec41c90a20ef732dee52c014138bdcde,82c9b75b983ba57c02a16c38ed258c79,pessima,"Produto de péssima qualidade,não recomendo.","[형편없음] 품질이 형편없는 제품입니다, 추천하지 않습니다.",quality,,quality
+db074932c31a933dd2d9aa760d6b9da9,3a203dae3518150da6b12031076d6cff,,Otíma,아주 좋아요,none,,none
+047486d3e6302a4b529d91d4a2620a8f,a841d4f6334d9f62504a151e34babe90,,Gostei!!!,마음에 듭니다!!!,none,,none
+59194b4fb7b9bc7d0adaad99fdc07823,f2fef86d37e16a1ecdf91073beba7f7b,,Produto de ótima qualidade!,품질이 아주 좋은 제품입니다!,none,,none
+7a7afc1cb30999dac0b26da01642f8aa,08c3d8da1ee7ffc88a41cd145a4675ba,Muito bom,Recebi antes do prazo de entrega,[매우 좋음] 배송 예정일보다 일찍 받았습니다,none,,none
+38293117d9b01208d05a0cc29a90ad08,d1d539886286149eb3de077b14628918,Produto entregue danifica,O produto foi entregue quebrado. nem foi preciso abrir a embalagem para perceber que o mesmo nao foi embalado corretamente,[파손되어 배송된 제품] 제품이 파손되어 배송되었습니다. 제대로 포장되지 않았다는 것을 포장을 뜯어보지도 않고 알 수 있을 정도였습니다,damaged,,damaged
+dea399e826cc0c091d9af30f4a9ec7bf,88f162df555c1ba5f45becb23b9e521b,,nao posso avaliar nada ate hj na recebi nada,오늘까지 아무것도 받지 못해 아무것도 평가할 수 없습니다,not_delivered,,not_delivered
+e42f269a8a2e0541af042056181bb0c1,f9ae26d365fbefe7d1d7510effa84d3d,,Estou tentando trocar meu produto. Pedi um waterpik 220 volts e me entregaram na voltagem 110.Para vender é fácil mas para trocar vc não consegue falar com ninguém.,상품 교환을 시도하고 있습니다. 220볼트 워터픽을 주문했는데 110볼트 전압 제품으로 배송되었어요. 판매할 때는 쉽지만 교환하려고 하면 아무와도 연락이 되지 않네요.,wrong_item,,wrong_item
+d76e69ca8e2da164a062440dbbfbc396,834bdbbdc1729b2ae17520e7a32397fb,,Determinado ,확실함,none,,none
+00fe7ad9bd275095529b06d8d0bc3406,e32209bcb9c95a291a1a0e971df14bdb,entrega rapida,Produto bom com entrega rapida mas veio 1 cabide quebrado.,[빠른 배송] 배송이 빠르고 좋은 제품이지만 옷걸이 1개가 부러져서 왔습니다.,damaged,,damaged
+1792b41a34c6e0619c0387e9fa8f80af,773f515d33d86f596ef646f6864670c0,,"Ainda não foi entregue o pedido e já passou do prazo da entrega. O status do pedido não era atualizado diariamente. Foi atualizado hoje que estava vindo para minha cidade, espero a entrega.",주문한 상품이 아직 배송되지 않았고 이미 배송 기한이 지났습니다. 주문 상태가 매일 업데이트되지 않았어요. 오늘에야 제가 사는 도시로 오고 있다고 업데이트되었는데 배송을 기다리고 있습니다.,not_delivered,,not_delivered
+6cd556b04644bd004a390abab0fe02b9,f19173015566f0318e6e12ea9dc36b11,Produto bem basico!,Esperava mais!,[매우 기본적인 제품!] 그 이상을 기대했는데요!,quality,,quality
+ad4353440dddfe0fbe463a849236776c,8511c084d79be37aa0cdc0c9985738d3,recomendo,ótimo preço e entrega rápida ,[추천합니다] 좋은 가격과 빠른 배송,none,,none
+a114537fe074a4919a63ce100eca9bdd,9b7f6a07a07a4c0bd19e65f861f29f6f,Tudo ok,"Compressor para secar veículos, nesse propósito ele foi exemplar. A carcaça é de um plástico que não aparenta ser resistente, mas só o tempo dirá. O fluxo de vento é ótimo.","[모두 OK] 차량 건조용 컴프레서인데, 그 목적에는 모범적이었습니다. 본체 하우징이 튼튼해 보이지 않는 플라스틱이지만 시간만이 말해주겠죠. 바람 분사량은 훌륭합니다.",none,"기준 변경(11-20): quality → none, 만족 + 가벼운 아쉬움",quality
+8e7254701f6a900b05d03d8c8ecb1e00,df9f35f4d3e966c35d7c1c81c4c7ba73,bom,"muito bem embalado, mas demorou muito a chegar.",[좋음] 포장이 아주 잘 되어 있었지만 배송되는 데 시간이 너무 오래 걸렸습니다.,late,,late
+b6cf84b6a03fcb72b81d806fa424888e,1f4010e63b5ac13defa48305766a912a,,"Após a compra no site, fiz a solicitacao do cancelamento da msm e nao fui atendido. Tentei várias vezes entrar em contato e nao consegui. Agora que o produto chegou quero devolve lo.",사이트에서 구매한 후 취소 요청을 했으나 처리되지 않았습니다. 여러 번 연락을 시도했지만 성공하지 못했습니다. 이제 제품이 도착했으니 반품하고 싶습니다.,service,,service
+4349a99cb629ca2cf7f6c49a77930a9c,a742e3a941299687aed413c581a7dce9,,"Não recomendo a loja pq demorou muito a entrega. E quando compramos é pq é
+Já estamos precisando",배송이 너무 오래 걸려서 이 상점을 추천하지 않습니다. 우리가 구매할 때는 이미 당장 필요해서 사기 때문입니다.,late,,late
+e4335df972c621d80e59bd5f87df0eea,a1fecacc69af0a9d178e614955cc7bf8,,Acredito que o produto não funciona pois é repelente e tinham vários mosquitos perto dele,퇴치기인데 근처에 모기가 여러 마리 있어서 제품이 작동하지 않는 것 같습니다.,quality,,quality
+387f9786a2a1e00ae0ecad8da2e59530,321b1257cfaf6c0ca8a709d230158920,,"Tudo entregue certo, só o tapete que era bem mais claro do que o da foto. Por isso dos 3 pontos","모든 것이 제대로 배송되었지만, 러그가 사진보다 훨씬 밝은 색상이었습니다. 그래서 별 3점을 줍니다.",wrong_item,,wrong_item
+b52f9ffdcd1a990bdf5da137f3106382,42f5954cda381bd032934ee38c453711,,"RECEBI UM PRODUTO CERTO E O OUTRO ERRADO.NÃO ESTOU SATI FESTA,
+ PORQUE ACHEI A PARTE DE DEVOLUÇÃO DAS lannister DE DIFÍCIL ACESSO.TIVE LIGAR PARA CONSEGUIR DEVOLVER E AINDA NÃO RECEBI O OUTRO PRODUT",상품 하나는 올바르게 수령했고 다른 하나는 잘못 수령했습니다. 만족스럽지 않습니다. 라니스터의 반품 신청 부분이 접근하기 어려웠기 때문입니다. 반품을 진행하려면 전화를 해야 했고 아직 다른 상품을 받지 못했습니다.,wrong_item,오배송 1개 + 반품 절차 불만,wrong_item
+9fc1ef2d9eef8c641861596d9a9268e7,68fb895df51e234a55fbf5c30c873fd2,maravilhoso!,"Ameeeeei em tudo o produto, chegou beeem antes da data prevista, só elogios! Continuem assim","[놀라워요!] 제품의 모든 것이 정말정말 마음에 들고 예정일보다 아주 일찍 도착했어요, 칭찬밖에 없네요! 계속 이렇게 해주세요",none,,none
+f2b108c5d11272b82ad5a4df7e65b251,7948985f993a3dba42989d5ffef9435d,mec,"achei a entrega relativamente rápida segura, com o estado do objeto intacto ",[괜찮음] 배송이 비교적 빠르고 안전하다고 느꼈으며 물품 상태도 손상 없이 멀쩡했습니다.,none,,none
+2bc541e56886564bd4070bf42fa0db27,4baf66d022680c163d31c85a42b6bbd6,,Produto Travou. Não destrava. 6 dias da compra e agora amanhã é feriado... Como devolver?,제품이 잠겼습니다. 잠금이 해제되지 않아요. 구매한 지 6일 지났고 당장 내일은 공휴일인데... 어떻게 반품하나요?,damaged,,damaged
+1a5c7eff049b52c66f30b23f8d5d85eb,b5ee9c8a7edd714067ee2db82c6da589,Falha na entrega ,Comprei dois produtos e só entregou um.,[배송 문제] 상품 2개를 구매했는데 1개만 배송되었습니다.,not_delivered,,not_delivered
+993b7320ffc5616675a2014cba0ead62,9d27b66cd7dfe58587bd778c83c4d5a1,,O frete foi pago e tive que buscar o produto nos correios o que eh um absurdo ,배송비를 지불했는데 우체국에 직접 가서 상품을 찾아야 했습니다. 말도 안 되네요.,other,,other
+65ff44bd244a402fce0344361cbad5c9,7019458b7daa836337aa0601b272dffa,,O produto foi entregue antes do prazo. Muito satisfeita,제품이 기한보다 일찍 배송되었습니다. 매우 만족합니다.,none,,none
+a7311582692d9983369ba5e4ca83b59b,1a9eb3bcc740324dc4c07ee364ef837d,,devolvido ao Correio por engano da Portaria,경비실의 실수로 우체국으로 반송됨,not_delivered,,not_delivered
+a22212d6b634a8f8461074b6dd0c8b6b,de31b55d7cafcd6ebb9bc6aa3c28a55c,,Entrega antes do prazo,기한보다 빠른 배송,none,,none
+e6796a71c1dc8160bd6efee20162eae5,50ef0803caecc37cffe206f09dbc70b3,Muito satisfeito,Muito bom!,[매우 만족] 아주 좋습니다!,none,,none
+7e3a93130ae3a1a1345cd08073629232,938ae4cc3e41fb0e80467cbd9b3b0b32,Produto não entregue ,"Comprei um bebedouro dia 08/04 e me deram um prazo de até o dia 30/04 para me entregar, hj já são 02/05 e não me entregaram não comprem nada vendido e entregue pela targaryen mando emails e não respondem","[미배송 상품] 4월 8일에 정수기를 구매했고 4월 30일까지 배송해 준다고 했는데, 오늘은 벌써 5월 2일인데 배송해 주지 않았습니다. 타르가르옌에서 판매하고 배송하는 상품은 절대 사지 마세요. 이메일을 보내도 답장이 없습니다.",not_delivered,,not_delivered
+ef2ad8304ff791bc56a7586cd228b97d,d807318c6ed8193c569cad0f755131fa,,"Não tenho como avaliar porque não recebi o produto, mas acredito ter sido por problema nos correios (greve de motoristas).","제품을 받지 못해서 평가할 수 없지만, 우체국 문제(운전기사 파업) 때문이었던 것 같습니다.",not_delivered,,not_delivered
+3fac31e7198f588a7cfdc106f0466491,26227999b191329fe62cd797aede5270,,Gostei muito do relógio. Era isso mesmo que eu queria. Somente o manual deixa um pouco a desejar.,시계가 정말 마음에 듭니다. 딱 제가 원하던 거였어요. 다만 설명서가 조금 아쉽습니다.,none,"기준 변경(11-20): other → none, 만족 + 가벼운 아쉬움",other
+8bc406ac3b0cd96a8e7cb12b976f91fc,07df21cf38c17b4fef05f15d23e3cce7,,Excelente serviço,훌륭한 서비스입니다.,none,,none
+2b7b8573087121217bd2378d3e2498c4,8b0d556af68672c609357030e4672671,,Não entregaram então não tenho como avaliar o produto.,배송이 되지 않아 제품을 평가할 수가 없습니다.,not_delivered,,not_delivered
+8892d9e70de3e86e4281abee4daa125b,6fae9a0c40ff98d96a5ce24aed7ad0c7,,chegou no prazo,제때 도착했습니다.,none,,none
+200af3f4bb0e4dd761e2c952e3208319,1f9624a22a45c44073523bcf6f1c47a2,,"Quando comprei constava um produto no estoque, uma semana dps entraram em contato falando q não tinha mais, pediram pra mim escolher outro produto, escolhi e daì falaram q meu pedido saiu do sistema.","구매할 때는 재고가 있다고 나와 있었는데, 일주일 뒤에 재고가 없다고 연락이 왔습니다. 다른 상품을 선택하라고 해서 선택했더니 제 주문이 시스템에서 삭제되었다고 하네요.",service,애매: 재고 없음 통보 후 주문 삭제 → 응대,service
+a08fe7f2252e098a6bc37c979a87de1e,578c61a097978687b2c5109f39efe918,,excelente ,훌륭합니다.,none,,none
+b560a91ba64545f166685f2aa1295923,41c7307fb0238baabade48573331cb55,,"Recebi o produto dentro do tempo estipulado...
+Porém o mesmo veio trincado. ",정해진 기한 내에 제품을 받았습니다... 하지만 금이 간 상태로 왔네요.,damaged,,damaged
+88f725c3980031c6118aec870a17c3a7,9837f6ffaeacce372cd038e4e634d870,,Foi tudo bem. O que demorou foi por causa do correio. Obgdo.,다 괜찮았습니다. 늦어진 건 우체국 때문이었어요. 감사합니다.,late,,late
+26979e5e51bf82035804a352d9f58dc0,61091d227e531114d8759b1372ba1d48,,"Produto entregue corretamente, porém achei que demorou! ",제품은 제대로 배송되었지만 오래 걸린 것 같아요!,late,,late
+c0e12d47fa92ab211a2ee55330262efd,18f9fbd712bb1da26f16a74e68f5361d,,"A maleta é bonita, porém, veio cheia de riscos e algumas falhas na parte de metal.",가방은 예쁜데 스크래치가 가득하고 금속 부분에 약간의 결함이 있네요.,damaged,,damaged
+e3202ceeedb2fe772370585cb408f9a2,d2029f1813972cb83dd49c3c27fcd304,,Parabéns show ,"최고예요, 아주 좋습니다!",none,,none
+b4b327ece190bdfda98e3a3e3417e597,cbcd88d04afac8b9bfc8e6d7a7f6e491,Pessima,"Comprei 02 canetas e recebi somente 01, e a NF foi emitida e paga constando duas canetas e ainda aguardando retorno do que ocorreu.","[최악] 펜 2개를 구매했는데 1개만 받았습니다. 영수증(NF)은 펜 2개로 발행되어 결제되었는데, 무슨 일인지에 대한 답변을 여전히 기다리고 있습니다.",not_delivered,,not_delivered
+b02ae085148e5e1eb6b11142ea9c653c,ec63f4c635c0636e67e6d9a51e923bff,,Demora na entrega,배송 지연,late,"애매: ""배송 지연"" 한마디, 수령 여부 불명",late
+c4cab6d06a9bca48ce665aec3fa340d4,942a2811a7a6e202eec1790c6b69be88,,"Comprei 4 toners (magenta, amarelo, ciano e preto). Um dos fornecedores (Tonerbras) fez a nota do amarelo e magenta porém entregou 2 magentas. Não consigo fazer a troca.","토너 4개(마젠타, 옐로우, 시안, 블랙)를 구매했습니다. 판매처 중 하나(Tonerbras)가 옐로우와 마젠타로 영수증을 발급해 놓고 마젠타 2개를 배송했습니다. 교환을 할 수가 없네요.",wrong_item,,wrong_item
+39a2d04f61b3905b4113b9f6ba538100,2721cdbb603d7ab34553d2e44a6f9ae0,,Porém produto de difícil instalação ,하지만 설치하기 어려운 제품입니다.,other,설치 어려움,other
+4d6d60c85ef19a00fd2396dbb8c067e9,beaa70f158221aa1ca0d8a5545b97569,,Não recomendo porque comprei um forno e dois dias depois fiz devolução porque queria uma outra marca. Até agora não tive ressarcimento do valor pago,추천하지 않습니다. 오븐을 구매했다가 다른 브랜드를 사고 싶어서 이틀 뒤에 반품했거든요. 지금까지 지불한 금액을 환불받지 못했습니다.,service,,service
+1183a732a40bcbb78ad519b4e8a509e0,dce46d381e2e85296ceba3ffbbe234b8,,"Foi a primeira vez que comprei pela internet, mesmo desconfiada resolvi arriscar.Espero que meu problema se resolva o mais rápido possível,pra futuramente poder fazer novas compras.Aguardo resposta.",인터넷으로 처음 구매해 보는 거라 의심스럽긴 했지만 위험을 무릅쓰고 구매했습니다. 제 문제가 가능한 한 빨리 해결되어 나중에 다시 구매할 수 있기를 바랍니다. 답변 기다리겠습니다.,other,애매: 문제가 무엇인지 불명,other
+4224d0c931babea1bb3096c15f9bbc97,ae9c4f04442a554b5659e9521a00c455,,O tecido de confecção não é da melhor qualidade. Não comprarei mais esse produto.,원단 품질이 최고는 아닙니다. 이 제품은 다시 구매하지 않을 것입니다.,quality,,quality
+e2cf110f0b3bf0b086b3acbe02992079,a515e33fab03f40fa9ceade70d3fd725,,"Muito bom produto é bonito eu recomendo.
+É ainda chegou bem antes do prazo.",매우 좋은 제품이고 예쁩니다. 추천합니다. 게다가 기한보다 훨씬 일찍 도착했습니다.,none,,none
+2382f537185200cc8ae0919be8bd34a7,1fa4bffa6539c9b85fa24de8db7b2d48,Ruim ,Parecia um produto de melhor qualidade ,[별로예요] 더 좋은 품질의 제품인 줄 알았습니다.,quality,,quality
+93a0fc32fe205fd8864998671983b7af,d307290675e59c844ebde65696377750,,"Infelizmente a prestadora de serviços não tem capacidade de avaliar nem o tamanho de um capacete pedi um 61 veio um 58 
+Fiz a devolução perdi a vontade é o encanto pelo produto e pela loja",안타깝게도 서비스 제공업체가 헬멧 크기조차 확인할 능력이 없네요. 61 사이즈를 주문했는데 58이 왔습니다. 반품을 진행했고 제품과 매장에 대한 마음이 싹 사라졌습니다.,wrong_item,,wrong_item
+d1b89eb71320013e92977919dac87454,d3cc6a0be5a659e6c515010d99e9c335,,"Produto maravilhoso, compra fácil, entrega antes do prazo. Perfeito! Super indico.","훌륭한 제품, 쉬운 구매, 기한보다 빠른 배송. 완벽합니다! 강력 추천해요.",none,,none
+880814050d03f00b83374055274a3f9d,1e0f40bbfe787796d0c56e3795dc94d8,Relogio de pulso,"Prazo de 3 dias úteis para entrega. Foi Comprado para presente do dia dos pais 06/08, 4 dias para entregar e não foi entregue!
+Se não consegue entregar no prazo aumente os dias !!!","[손목시계] 배송 기한 영업일 기준 3일. 8월 6일 어버이날 선물로 구매했는데, 배송에 4일이나 걸리고도 아직 안 왔습니다! 제때 배송할 수 없다면 기한을 늘리세요!!!",not_delivered,,not_delivered
+df92ed71cfc3be12198e0a8217fd5af7,0572a001d46280ab9ab95964665ff768,,A caneta espiã não funciona queria que vocês manda se outra para mim pôquer que vocês mandou não funciona não carrega não posso ficar com ela sim ,스파이 펜이 작동하지 않아서 다른 상품으로 다시 보내주셨으면 합니다. 보내주신 게 작동도 안 하고 충전도 안 돼서 이대로 가지고 있을 수가 없네요.,damaged,,damaged
+75063e46dc568ebfc4ccda0d8e28c245,86f21bf63784876b9fd6d35f46581d72,Regular,"Os outros produtos, a loja ofereceu mas não cumpriu com a entrega.",[보통] 다른 제품들도 판매처에서 제안했지만 배송을 이행하지 않았습니다.,not_delivered,"애매: 다른 상품 배송 불이행, 내용 불명확",not_delivered
+0fb11602f1f5e7658c459764873d6759,646e62df54f3e236eb6d5ff3b31429b8,,"Produto correto, entregue no prazo, preço bom.",올바른 제품이 기한 내에 배송되었고 가격도 좋습니다.,none,,none
+48b38aa9000d66f72d3edc46a1cd6bea,bbfbe3c62a4a810fb97d10267acb5f10,,Achei demorada a entrega pelo tamanho da mercadoria!,상품 크기에 비해 배송이 오래 걸린 것 같아요!,late,,late
+a08723bcece623658bbf866443da37e3,9953966666a1f0ea583d94649ea21344,,"a voltagem aqui e 220 v e veio 110 v , mas ja contactei e o fabricante fui prontamente atendido.",여기 전압은 220V인데 110V가 왔어요. 하지만 제조사에 이미 연락했고 즉각 처리를 받았습니다.,wrong_item,,wrong_item
+ae501aff8d8cc761c92008e6afd9dcaa,7845a2492ab1b4f2cf3d56c7b8da1446,,chegou antesdo programado,예정보다 일찍 도착했어요,none,,none
+8ffbe00474d3e6008451ecddde17f81a,0efd493233dcc9266a7423754db0079c,,"comprei 3 produtos e até agora só recebi 1, a gente não consegue acompanhar os pedidos!","제품 3개를 구매했는데 지금까지 1개만 받았고, 주문 배송 추적이 안 되네요!",not_delivered,,not_delivered
+9c7007cbcca23c0887c2dee4d9324a85,6eadf3654aee7c1c335e7f0ca86d69fa,,"Ainda não recebi meu produto, já faz 20 dias de comprei e até agora não chegou",아직 상품을 받지 못했습니다. 구매한 지 20일이 지났는데 지금까지도 도착하지 않았네요.,not_delivered,,not_delivered
+5cc07956bd0c9fe0671cf44b866837ba,7ac6f4778cd283c6b76c66fe1e0d4431,,"Produto chegou como combinado em perfeitas condiçoes, recomendo.",약속대로 완벽한 상태로 상품이 도착했습니다. 추천합니다.,none,,none
+5a6214bd950cf5ef81a7fdefba14917b,a2d61fcc6a85b2662e5ba230a206dd72,,Boa ,좋아요,none,,none
+c3f5f65fe2c422af4564f400a25c7f33,dadc329b35c6c0dcbe7c3ddb1923f51a,Recomendo,"O produto é muito bom. Recomendo.
+O problema foi que recebi o produto em 220V e pedi em 110v...",[추천합니다] 제품이 아주 좋습니다. 추천해요. 문제는 110V로 주문했는데 220V로 받았다는 점입니다...,wrong_item,,wrong_item
+21d512be75c06a5677bd2b50935659ca,4781da20482e1cd01049b1f299ead78a,,rapido e seguro,빠르고 안전해요,none,,none
+df0eacf4d85c543131c4ebdda368743d,bd692242647dcc885acaafe72c34eae0,,"veio produto diferente da foto , modelo diferente
+ ","사진과 다른 제품이 왔어요, 다른 모델이네요",wrong_item,,wrong_item
+9664f04479a9c7790647b86ff0790817,b2d1b05f793967d7cd1700b103bf0cc7,Nao gostei,Nâo era o que eu esperava e o que parecia. Tentei devolver e não consegui apenas dois dias depois do recebimento,"[마음에 안 들어요] 제가 기대했던 것, 그리고 연출된 모습과 달랐습니다. 수령 후 단 이틀 만에 반품하려고 했는데 못했어요.",wrong_item,애매: 기대·연출과 다름 + 반품 못함,wrong_item
+382d855ffdd4f5e66594dbfb1566e96f,f506fd1443d94ad16f25a94426fb8805,10.0,Cada vez que compro mais fico satisfeita parabéns pela honestidade com seus clientes 👏👏👏👏?,[10] 구매할 때마다 더 만족스럽네요. 고객에 대한 정직함에 칭찬을 보냅니다 👏👏👏👏?,none,,none
+eda19eef0167fcf6223eba2c1e592203,0c2bc0e5935dcca29a9e0cc2e5236a13,,"Nao Recomento, vendem produtos indisponivel no estoque. Depois temos que esperar a boa vontade do estorno.",추천하지 않습니다. 재고가 없는 상품을 판매해요. 그러고 나서는 환불해 주기를 묵묵히 기다려야 합니다.,service,,service
+3664129b0b108f80ebd12dacd01f8ebf,63e2032f511dd7a0ac625d8bda0a07c9,,"A mochila é boa,o zíper agarra um pouco mais é por causa do material da mochila que é tipo uma napa ou lona",백팩은 좋은데 지퍼가 약간 뻑뻑해요. 그렇지만 나파 가죽이나 캔버스 같은 백팩 재질 때문인 것 같아요.,none,"기준 변경(11-20): quality → none, 만족 + 가벼운 아쉬움",quality
+598c90923dc623eb685f9fdc548e29ec,2bc1eac46ee8d6fad3f7369668f1bdf0,,A mercadoria foi roubada nos correios. Estou aguardando reposição. ,우체국에서 상품을 도난당했습니다. 재발송을 기다리고 있습니다.,not_delivered,,not_delivered
+e7c06f0c7dd0fbfa56a8804503d44b1c,3fdc7dae10900f3b484cae506870d823,,só não gostei da qualidade do pano da cortinha poderia avisar que é plastico e não pano,커튼 천의 품질이 아쉬웠어요. 천이 아니라 플라스틱이라고 알려줬으면 좋았을 텐데요.,wrong_item,안내 없이 천 대신 플라스틱,wrong_item
+d8ee84e8b2c300ba039fa2dd12a231c2,24b5077ff1a5cfb489ffaf2a6ae71f43,,Recebi o produto diferente do que comprei,제가 구매한 것과 다른 제품을 받았습니다.,wrong_item,,wrong_item
+a94124008ee71e180f467f0414347d62,6e4b5a4f0fc48a4b809d2fdf15c97549,,"Infelizmente deixou a desejar, porque paguei 45 reais de entrega. Para ser entregue na minha residência, mas não foi isso que aconteceu. Tive que ir na angencia dos correios pra buscar o meu pedido.","안타깝게도 아쉬웠습니다. 집으로 배송받으려고 45헤알의 배송비를 냈는데, 그렇지 않았거든요. 제 주문건을 찾으러 우체국 지점까지 직접 가야 했습니다.",other,,other
+ff2e013fc115e2c9d5d21874e673d1d6,984b33682c48ca8bfd773ebdfd0161fe,Item nao entregue,Consta na NF 2 itens orem apenas 1 foi entregue. Ja solicitei informaçao sobre o item faltante.,[미배송 품목] 영수증(NF)에는 2개 품목으로 적혀 있는데 1개만 배송되었습니다. 누락된 품목에 대해 이미 문의했습니다.,not_delivered,,not_delivered
+fc9024c4baf1af87364b6a608ebf7e60,d2dd52f27ff69c333cfe7c6dbd4a6a08,,Chegou na data combinada nota 10 recomendo,"약속한 날짜에 도착했어요, 10점 만점에 10점, 추천합니다.",none,,none
+ca8268e52130a8c373fccf43c7118d8f,2e58b7c9ceac16033e568d728d30d620,ótimo ,Fiquei contente com a agilidade de vocês e a preocupação que vocês tem com os clientes. Parabéns. ,[훌륭해요] 빠른 처리와 고객에 대한 배려에 만족했습니다. 수고하세요.,none,,none
+18fd8314a11f9a00cb85e8ef9aa70042,7a363dd1eb003c19a36e4eba73e3105d,,"O status da entrega é ruim, sempre desatualizado, mostra que teve erro na entrega, mudam o prazo e no fim entregam antes. ","배송 현황 상태가 별로예요. 늘 업데이트가 안 되고 배송 오류가 났다고 표시되며, 배송 기한을 변경하다가 결국에는 더 일찍 배송되네요.",other,,other
+a4c64ce6de99f5006355d58fa3bc0097,96441f25ae3571bffdceb39da1ae7f00,,demorou um pouco mais o produto e exelente,시간이 조금 더 걸렸지만 제품은 훌륭합니다.,none,"기준 변경(11-20): late → none, 만족 + 가벼운 아쉬움",late
+e9882ea747c0b361361011ef5eb42cc6,5c3ed80bbf87273549529ebc6a45650d,,Estou esperando o pedido sei que o correio sempre atrasa,주문한 상품을 기다리는 중입니다. 우체국은 항상 늦는다는 걸 알고 있어요.,not_delivered,,not_delivered
+249d045d886b7700fb5b25db05d92dee,be70a6a2c7e50ca21ec40bbacd429e5c,,"Fiz uma compra em um so pedido de uma TV e um cabo hdmi e vieram separados na entrega. Tv chegou 1° e cabo depois de 4 dias, não adiantou eu comprar junto.",TV와 HDMI 케이블을 한 번의 주문으로 구매했는데 따로따로 배송되어 왔어요. TV가 먼저 오고 케이블은 4일 후에 와서 같이 산 보람이 없었네요.,other,애매: 분할 배송으로 케이블만 4일 늦음 → 기타,other
+f579ac129ec53ea72326c63a0607be3a,75c84c78ed440df887c1dd6d38311dca,Bom,Barato mas poderia ser melhor o produto,[좋음] 저렴하지만 제품 품질이 더 좋을 수도 있었겠네요.,quality,,quality
+63d6f065a7483e120bec0f5825e1c40e,1d23106803c48c391366ff224513fb7f,,"Comprei 4 produtos, mas recebi apenas um. Prejuízo total! Não recomendo.",제품 4개를 구매했는데 1개만 받았습니다. 완전 손해네요! 추천하지 않습니다.,not_delivered,,not_delivered
+5df47c9727d7e036afb02671fc3ef2ae,7b4a44bc5f1454fa1a746c97a135011d,,Produto chegou bem antes do prazo. Muito bem embalado. Tudo certinho. Recomendo,제품이 예정보다 훨씬 일찍 도착했습니다. 포장도 아주 잘 되어 있고 모든 게 정상이네요. 추천합니다.,none,,none
+3a52de5acf044b3bd339b7f860a98a8d,c2ccb6c2af36d8492e83ecf528f2755c,Dentro da estatística ,"Primeira vez que tenho problemas com a lannister. Acredito que não seja comum, dado meu histórico de compras. Espero que não se repita ;)",[통계적 범위 내] lannister에서 구매하면서 처음으로 문제가 생겼네요. 그동안 구매 이력을 보면 흔한 일은 아닌 것 같습니다. 다시는 이런 일이 없기를 바랍니다 ;),other,애매: 문제가 무엇인지 불명,other
+a7d5654d3f9e2f8853ea31926dd462e7,14dbe374dedd03ff06285484791c8d4e,,Veio capa de colchão queem. Na hora da compra não foi me informado o tamanho. O que já é uma falha. Acho que o cliente teria que ser orientado sobre medidas. Estou esperando orientações para devolver ,"퀸 사이즈 매트리스 커버가 왔습니다. 구매할 때 사이즈 안내를 못 받았는데, 이미 이건 문제입니다. 고객에게 치수에 대해 안내했어야 한다고 생각합니다. 반품 절차 안내를 기다리고 있습니다.",wrong_item,애매: 사이즈 안내 부족 → 설명과 다름,wrong_item
+7a7cfd43f9b3c7ef29c931148e40aa61,d8bd1a832e609b5dfb2e9ff4591720b8,,"como eu esperaca
+",기대했던 대로입니다.,none,,none
+27a2c4ec03f46c59ea4983d695a71bdf,a70b9ff516da648dcee359a50611fe6d,,É a quarta chave canivete que compro lannister e nenhuma delas Deu para dar ficar na minha chave do meu Vectra outra coisa quero devolver às 4 horas que comprei Que p**** é brincadeira,lannister에서 폴딩키를 4번째 구매하는데 내 벡트라(Vectra) 차 열쇠에 맞는 게 하나도 없네요. 구매한 4개 다 반품하고 싶습니다. 무슨 장난하는 것도 아니고.,wrong_item,,wrong_item
+949cb25b2522e9e7dc4fd06c7a92445b,79fe48b364804e62431c8f465e16f76e,,Nao revebi ate agora,지금까지 못 받았습니다.,not_delivered,,not_delivered
+082eb17b6aa03398be816eeb2a66928f,1bc003426b11b20491aa5b7810c9cbf2,,Achei o material ruim,소재가 안 좋다고 느꼈습니다.,quality,,quality
+7f560b419fcc190e16cb86dd2dc49348,6ce893d804dc1a09876e09ef2537b8f4,,"Leve parece plástico mais pelo preço compensa
+",가볍고 플라스틱 같지만 가격 대비 괜찮습니다.,none,"기준 변경(11-20): quality → none, 만족 + 가벼운 아쉬움",quality
+4d688e0bd642ef9637f35fe41475b781,5fec03fce725fff481779aff4be805d8,Sob análise,"Comprei 3 produtos e só recebi um.
+Não recebi nenhum contato da empresa para falar sobre a falta dos outros 2 produtos; se vou receber, ou não.",[검토 중] 제품 3개를 구매했는데 1개만 받았습니다. 나머지 2개 제품이 누락된 것에 대해 받을 수 있는지 없는지 업체에서 아무런 연락을 받지 못했습니다.,not_delivered,,not_delivered
+67283f62d9ef2068c3427b20c161e928,e96a8e16dcbfb70e75e54d34c6e832c4,Produto Bom,"Apenas acho que poderia vir melhor embalado, ainda bem que não era nada que quebrava... mas o produto é ótimo!","[좋은 제품] 포장이 좀 더 잘 되어 왔으면 좋았을 텐데, 깨지는 물건이 아니라 다행이었네요... 그래도 제품은 훌륭합니다!",none,"기준 변경(11-20): other → none, 만족 + 가벼운 아쉬움",other
+2ec1410b425480c27ab0d4c5774145f9,4dac5a355ca2b9da23d60ed243be5673,Estou aguardando.,"Comprei 5 cadeiras e recebi 3. 
+Estou aguardando as 2 cadeiras restantes do pedido.",[기다리는 중입니다.] 의자 5개를 구매했는데 3개만 받았습니다. 주문에서 남은 의자 2개를 기다리고 있습니다.,not_delivered,,not_delivered
+ce521b6c0abfdade438ea77b9b605a04,69ab22fd4d1d7d39481c76b4da5b9621,,"Produto chegou dentro do prazo. Gostei muito da progressiva let me ne ela não causa desconforto algum, eu mesma apliquei, sequei e pranchei em mim mesma. Recomendo ",제품이 기한 내에 도착했습니다. let me be 매직약이 불편함도 전혀 없고 정말 마음에 듭니다. 제가 직접 바르고 말리고 고데기까지 했습니다. 추천합니다.,none,,none
+85a078cfbec8194d1bb8d0dad5f98876,1da00355018ed3e0fdd548cf3ddada99,,Confiabilidade com informações corretas e prestezas nas entregas.,정확한 정보로 신뢰가 가고 배송도 신속합니다.,none,,none
+f360043b6afe7152604eb2dbaa5a192e,182603ac5f9e38b3108c8800a46406fc,,Atendeu as minhas expectativas e chegou muito rápido! Bem antes do prazo.,기대 이상이었고 정말 빨리 도착했어요! 예정일보다 훨씬 일찍 왔습니다.,none,,none
+986ab1a30d3177315ed0f6433996eabb,64439b9234594e291aa9a30c226f257e,Respeitem mais os cliente,Vcs são todos enrolados não teem respeito com p cliente até hoje meu produto não chegou só sabem mentir entregar que é bom nada mais de 20 dias e não me entregaram nada,[고객을 좀 더 존중하세요] 당신들은 전부 일처리가 엉망이고 고객에 대한 존중이 없네요. 지금까지 제 제품은 안 왔고 거짓말만 할 줄 알지 배송해 주는 건 하나도 없네요. 20일이 넘었는데 아무것도 안 가져다줬습니다.,not_delivered,,not_delivered
+39bae51b52296f1f43ed013b94582be1,864a3b3cc4c7ea1045528ea46f1848e9,,"Apesar do atraso da greve dos correios, meu produto foi entregue bem antes do prazo.
+Satisfeita com minha compra e qualidade do produto.
+",우체국 파업 지연에도 불구하고 제 제품은 예정보다 훨씬 일찍 배송되었습니다. 구매와 제품 품질에 만족합니다.,none,,none
+0dc1d6d30937792cf1e8b53fc802f1fc,8e86bb7701f5738e9b750b76bae492bc,,"Loja boa , porem entrega bem demorada por um produto São Paulo",상점은 좋은데 상파울루 제품치고 배송이 많이 늦네요.,late,,late
+784699a98d2325304381dd4686c1b0fc,31ce7a72b9fa6f054483ebecaf0aae60,,Só de chegar exatamente no prazo já ganhou meu conceito parabéns ,딱 제시간에 도착한 것만으로도 마음에 듭니다. 축하해요.,none,,none
+b3743187dd10a0e64929c08e343a934b,336ef87a9f46bbd3c3f542af792c1644,,"Deveria ter fotos reais do produto. No caso do relógio, deveria ter uma foto no pulso pra saber mais ou menos o tamanho real. Esse que recebi é um mini. Parece relógio que ganha quando compramos doce.",제품 실물 사진이 있어야 합니다. 시계의 경우 실제 크기를 대략 알 수 있게 손목 착용 사진이 있어야 해요. 제가 받은 건 미니 사이즈네요. 과자 살 때 사은품으로 주는 시계 같습니다.,wrong_item,,wrong_item
+070dc070834a65b7bf328f093b141535,084420ecc28fd09f04b4d0c5fa9929e1,,"GOstei muito, veio certinho","매우 마음에 듭니다, 문제없이 잘 왔어요.",none,,none
+88b68c2cd3f38d9fa50a6c10d0fe38fe,3aa0a75931f649d9e3e83aaa9d6a95e7,,"Gostaria de saber como proceder para receber o produto, pois ainda o quero.",제품을 여전히 받고 싶은데 어떻게 해야 받을 수 있는지 알고 싶습니다.,not_delivered,,not_delivered
+a15bec4c28ef6d3d4c654f66115be775,550a0a633eaf0af78258105794106c1c,,muito obrigada ,정말 감사합니다.,none,,none
+973a2a6b811f2295d788c22c4f2ab253,ae647800f7009520d784c9c9ab2de7be,,"Compramos uma torneira para o banheiro , torneira cascata e é uma peça muito delicada de vidro , ela veio com um trincado no círculo, fiquei muito chateado pois não é uma peça cara c defeito",욕실용 폭포 수전을 구매했는데 유리로 된 매우 섬세한 제품입니다. 원형 부분에 금이 가서 왔네요. 결함이 있는 비싼 제품도 아닌데 너무 속상했습니다.,damaged,,damaged

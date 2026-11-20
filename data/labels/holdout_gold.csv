@@ -1,0 +1,57 @@
+review_id,order_id,title,message,translation_ko,label,note,draft_label
+29a386b840ba3eab0985d34a1ff3b7b3,d3b73e2ef2f6499b266d6ff81ac7efa6,,"A voltagem veio errada, e demorou de mais pra chegar.Inclusive fiz hj a logística reversa. 
+Espero que o inflado certo não demore a chegar.",전압이 잘못 왔고 배송도 너무 오래 걸렸습니다. 오늘 반품 택배 보냈어요. 올바른 에어 제품은 오래 걸리지 않고 도착하길 바랍니다.,wrong_item,오배송(전압) + 지연 → 우선순위상 오배송,wrong_item
+41ce707d280b6c895cbf315187ac2573,c3268641873c510f155cf452759b1ace,,ATENDIMENTO EXCELENTE,훌륭한 고객 서비스,none,,none
+924b23ca2ffa5f46e9e320c3b6b8dc31,bf99266f91395a536eec2caf09bad879,,Péssima loja,최악의 상점,other,,other
+25bbb5a36c09e8bbeff1dc3a68d025a5,5b2f1ff03b77977af4258e7cfc2ec799,Recomendo,Muito bom!,[추천합니다] 정말 좋아요!,none,,none
+4729b88fe1b576e82de7c01ca11d5990,a190028f649b28fd7a98cee4d7e947c8,,"faltou mais cuidado com a caixa e o produto veio avariado, nada preocupante, mas mesmo assim é um defeito.","상자에 포장이 더 신경 쓰였어야 했는데 제품이 손상되어 왔습니다. 크게 걱정할 정도는 아니지만, 그래도 결함은 결함입니다.",damaged,,damaged
+9d4f03e32cb1a2c109e551b4b4c08b48,e5008df106f13cd85c17c69d0f6bd176,,Ate o presente momento so recebi um dos dois produtos q comprei,지금까지 구매한 제품 두 개 중 하나만 받았습니다,not_delivered,,not_delivered
+7849cd5df16bf1749bbafe81909f4df3,80dc6c8aaa5334db08944aab012bb8a7,,produto chegou no prazo e em perfeitas condições. muito prático e leve,제품이 제때 완벽한 상태로 도착했습니다. 매우 실용적이고 가벼워요,none,,none
+6d3d6c30e8318a946c8c1f89e577cd7f,3929d3d5fbe85ebabf5b1c42f10d686e,,O produto veio com defeito,제품에 불량이 있습니다,damaged,,damaged
+35f3a04fc6a0f513a7710defc8de9570,8aa07b58565103d7756d28e4f3985e74,,Onde posso obter informaçoes sobre a minha compra? Ainda não recebi ela,제 구매 정보는 어디서 확인할 수 있나요? 아직 제품을 받지 못했습니다,not_delivered,,not_delivered
+00311993b334898af860a795f15a054f,e809e9009327e4a97a5ec915477b240a,,Produto q n tinha na loja..receber n um produto q n gostei..,매장에 없던 제품.. 맘에 안 드는 제품을 받았네요..,wrong_item,,wrong_item
+9d0796cafe08bb0cb55874a82204d4c5,cf26282d538d870cf5e212b2f6c572b5,,"A empresa precisa fazer um estudo dos correios para onde vão a mercadoria, ainda não recebi o produto pois o mesmo está preso desdo dia 22/11 em um correio de reputação ruim.",업체는 상품이 어느 우체국으로 가는지 조사가 필요합니다. 11월 22일부터 평판이 좋지 않은 우체국에 보관되어 있어 아직 제품을 받지 못했습니다.,not_delivered,,not_delivered
+f39b68cf9840b62a1e9907726a2cbe31,09b457f1152126535a2e7d4a3b73ff6f,,Chegou antes do prazo,예정일보다 일찍 도착했습니다,none,,none
+858226160cc0d0fd05b08548ecc4f02c,c05e92bb9bfed43c6e5b6d3723fbcc2f,Produto não chegou,"Olá,
+O produto retornou para o CD, vou receber um reembolso?","[제품 미도착] 안녕하세요, 제품이 물류센터로 반송되었는데 환불을 받을 수 있나요?",not_delivered,,not_delivered
+38cbc881d13160b5b01bbbb7ed121e40,0da43144c61f413957a7e7c8b2555dad,,Acho de uma incompetência extrema colocar e vender um produto em disponibilidade no ato da compra e o jogar na indisponibilidade logo depois por ver que o produto foi vendido num preço baixo. Só isso ,"구매 당시에는 판매 가능 상태로 해두고, 저렴한 가격에 판매된 것을 확인하자마자 품절 처리하는 것은 cực도로 무능한 처사라고 생각합니다. 이상입니다.",service,,service
+dc1378eafc9db3c71939dc793855d8e6,b6230773d920876bc61d03d8b93263a9,,Muito bom! Recebi bem antes do prazo. ,정말 좋아요! 예정일보다 훨씬 일찍 받았습니다.,none,,none
+c405acae17f1a8c3b62268169acf1fc0,e3f0b99663affed1a7f0f74ae482f636,,Gostei do produto,제품이 마음에 듭니다,none,,none
+d25ba822c38ba471bc6f4b3c0e5926c2,e8dcb5c19d58dc860f2c4a1594dff6b3,,GOSTEI MUITO DO PRODUTO,제품이 정말 마음에 듭니다,none,,none
+40a5d3c3941ba9975a32ab293c2e277d,95cae9dd806a2b045a98c5f253c74d0d,,"entrega antes do prazo estipulado, pena que tem uma travinha para a alça da mochila ficar levantada.","약속된 기한보다 일찍 배송되었지만, 배낭 손잡이를 세워두는 고리가 있는 점은 아쉽네요.",quality,,quality
+6aa17740826ef30fec761f1aea787d5d,caaf47e44c959a733f8665acac275e69,Vidro estragado,Veio com um vidro estragado,[손상된 유리] 유리 하나가 깨져서 왔습니다,damaged,,damaged
+1c676cbc49ce78a544866c3f6d9efac7,312a57661e067d44df1a3aa93b583a36,,"Recebi o produto incorreto... A capa que comprei é de couro, mas recebi outro modelo de ""plastico""! ","잘못된 제품을 받았습니다... 제가 구매한 커버는 가죽인데 ""플라스틱""으로 된 다른 모델을 받았어요!",wrong_item,,wrong_item
+2d474ab2e43fbed75a3893384c8148c6,72720cd963d6632b6d378ca9baca8963,Produto falsificado ,"Comprei esperando um produto original e com selo do inmetro. Recebi 3 bonecos que são claramente falsificados, com embalagens amassadas e sem selo do Inmetro.","[가품] 정품이자 Inmetro 인증 마크가 있는 제품을 기대하고 구매했습니다. 뚜렷한 가품 피규어 3개를 받았고, 포장은 구겨져 있었으며 Inmetro 마크도 없었습니다.",wrong_item,,wrong_item
+06c35ce3034db2b3ff69b4187348660f,d6370a08f64a1248435649bd37eae011,Cancelamento não efetuado,"Solicitei o cancelamento do produto, porém mesmo assim foi entregue e recebido pela portaria do meu prédio. Me recuso a ter o trabalho de postar no correio.",[취소되지 않음] 제품 취소를 요청했으나 배송되어 경비실에서 수령했습니다. 우체국에 직접 가서 발송하는 수고를 하고 싶지 않습니다.,service,,service
+89216db27df2e36a9f519d45e7aeb6d2,fb3c1f08a4346c10895de685d7debb5d,,"A loja é maravilhora, sem nenhuma reclamação. Mas esse produto deixou a desejar, muito fraco material e acabamentos, não recomendo o produto!!!",상점은 불만 없이 훌륭합니다. 하지만 이 제품은 아쉽네요. 소재와 마감이 너무 부실해서 이 제품은 추천하지 않습니다!!!,quality,,quality
+79631f3d4c69a5650c301ec0ca139690,eaa862b99d06a963cff6699021d83f09,Sobre o fundo do relogio ,"O relogio em si é bom mas, esperava q tivesse os ponteiros no fundo em vez de um adesivo mas ta bom.","[시계 바탕에 대해] 시계 자체는 좋은데, 바탕에 스티커 대신 바늘이 있기를 기대했지만 그래도 괜찮습니다.",none,,quality
+0b9740c80aede334780599d37387228c,1fda06c4d014e1f00378d6f6e1d46cd1,,"Péssimo atendimento, não entregam no prazo, sem qualquer tipo de satisfação ao cliente. Horrível!","최악의 서비스, 제때 배송하지 않고 고객에게 아무런 설명도 없습니다. 끔찍해요!",not_delivered,,not_delivered
+b5c2bc3ab637deccf09d5d5d7663a688,dfc8f9a5ad0aeeca78deee699a7a570e,,Entregue no prazo certo e produtos de boa qualidade!,정해진 기한 내에 배송되었고 제품 품질도 좋습니다!,none,,none
+0ab34a82894c37fcf5e705285b9a289c,6733b557402fde0eb490241ee15fb252,Entrega não concluída,Quando entregar eu formulo uma opinião.,[배송 미완료] 배송이 완료되면 의견을 작성하겠습니다.,none,,none
+2bf0c7591c749c88eb1947577e438e6c,6b3138748728fe92cf423b0abf199c8b,Veio produto errado,"Loja mal organizada
+",[잘못된 제품이 왔음] 상점 관리가 잘 안 되어 있네요.,wrong_item,,wrong_item
+4fdae8b806ed4ef938e677701d27a565,3a85a31b3c013689dec78b3b5a951e3a,,Tudo certo. O Correio demorou a atualizar o rastreio mas chegou dentro do prazo. ,모두 좋습니다. 우체국에서 배송 추적 업데이트가 늦어졌지만 기한 내에 도착했습니다.,none,,other
+9c369ed243a04a4619d81a00b4d8c0de,1d868462a56ffa7bbcd66b5b003d2982,,"Tudo certo, ótimo produto","모두 좋고, 훌륭한 제품입니다.",none,,none
+cb96e3fd4051bed1d7dd952a221cbcce,09224348db675e0c2a00ebe2bd9599db,,"Eu indico esse produto ,realmente muito bom",이 제품을 추천합니다. 정말 아주 좋습니다.,none,,none
+40ff631b27322f0d881a87477be378ac,dda427569144edf4a458f8fed9d5ca4a,,obrigado vou recomendar mais pessoas material de primeiraparabens.,감사합니다. 더 많은 사람들에게 추천할게요. 최고급 소재입니다. 축하합니다.,none,,none
+1e3e8e031ffa18e9f6c7ca098f110f9e,27a14f1949c308b236684c6b7732eb03,,Gostei bastante,매우 마음에 듭니다.,none,,none
+197ef59a3372013b96abdb2c645d0b00,5cc63affb50754b86ebcc046f957c65b,,"recipiente veio furado
+coloquei o conteúdo em outro recipiente para poder usar.",용기에 구멍이 나서 왔습니다. 사용할 수 있도록 내용물을 다른 용기에 담았습니다.,damaged,,damaged
+271e4a57c944715d163fe02c844a62e3,ce5f7f7ad317c7433154353ccd683f5b,,"Excelente
+",훌륭합니다.,none,,none
+cfdaad4299ea1227e28556580f27d8f8,5cca24359ca7443aa609e17be46a0990,,Recebi o produto errado danificado mal embalado e parece ter sido aberto. Parece que o produto já foi usado. Quero o produto certo. Alice número 49 funko pop vinil. Recebi o 176.,잘못되고 손상되고 포장도 부실하며 개봉된 것 같은 제품을 받았습니다. 이미 사용된 제품 같아요. 올바른 제품을 원합니다. 앨리스 49번 펀코 팝 비닐 제품이어야 하는데 176번을 받았습니다.,wrong_item,,wrong_item
+bc4200ea45f2647efd34a24c165bb38f,d05843f19339db42477d8855fa69026d,Tive que ir buscar ,"A transportadora informou que eu estava ausente em casa, sendo que passo o dia todo em casa não teve nem opção de ligar para reclamar ..",[직접 찾으러 가야 했음] 저는 하루 종일 집에 있었는데 배송업체에서는 제가 부재중이었다고 하네요. 항의 전화를 걸 수 있는 옵션조차 없었습니다..,service,,service
+1e62f9d5cf5ccb955bfee492ab431d59,011bf86f1b7dacebda2c874333cf656b,,"Venho apenas um lustre, e eu comprei 2 fico no aguardo.",샹들리에가 1개만 왔습니다. 2개를 구매했으니 답변 기다리겠습니다.,not_delivered,,not_delivered
+6b4e82cc57d4310cc64986589666aa2b,e5890882225102403ce999fe5db85f83,,Fooi bem entregue,배송이 잘 되었습니다.,none,,none
+43cfbc8dff46568ac01d85d0411db6e3,2353193a857232c5eb9a7604fc505089,,estou aguardando a chegada do produto,제품 도착을 기다리고 있습니다.,none,,none
+e6723a5d74cb555a7c10c02280722e88,e22a05fe5e9468a3bc9527967feeb3c9,,"Tive que retirar no correio, se tivesse sido informada que não me entregaria em casa não teria feito o pedido...",우체국에서 직접 수령해야 했습니다. 집으로 배송해주지 않는다는 걸 알았더라면 주문하지 않았을 텐데요...,other,,other
+68fbc2efa80bcd747c95aedf9d210c6c,e16e5b4572640ddc3de053a9b0f6432b,,Produto entregue antes do prazo.,기한보다 일찍 배송된 제품입니다.,none,,none
+b1199ab254fa7847098f8047f324136f,18f39cbc016f34a22c870ef03cba5641,,Veio muito mal embalado sem nenhuma proteção contra impacto. O relógio veio solto dentro de uma caixa que cabia pelo menos 100 relógios. Produto chega todo balançado. Não gostei,충격 방지 처리도 없이 너무 부실하게 포장되어 왔습니다. 시계는 적어도 100개는 들어갈 상자 안에서 굴러다니고 있었어요. 제품이 온통 흔들린 채 도착했습니다. 마음에 안 듭니다.,quality,,other
+b48d676f6cbb5bfe53f834197db3dfe4,2e8a59579f027832343436a97c22499b,,"Produto não entregue dentro do prazo, e falta de posicionamento do produto. Onde o vendedor não soube me dizer o que houve com o produto.
+","제품이 기한 내에 배송되지 않았고, 배송 상황에 대한 안내도 없었습니다. 판매자도 제품에 무슨 일이 생겼는지 알려주지 못했습니다.",not_delivered,,not_delivered
+b418d5653392263667a48a3bf1ba9c68,f57f638b140f81ca2f2df180747bb46f,,Demorou mas chegou tudo certo. ,오래 걸렸지만 문제없이 잘 도착했습니다.,none,,late
+dc60fe7ff60a1cf8486f9cfbe1ae5d0d,7488164ec74fb9eeac75aea6e2a35004,,"Chegou antes que o previsto, tudo certo.","예상보다 일찍 도착했고, 모두 이상 없습니다.",none,,none
+ea2978324510bf6bb257a0e508384f75,cedd76fc5747c4fe238fffea929a9672,Super recomendo,"Muito bom, atendeu o prazo e entregou o produto com integridade garantida. Parabéns!!!","[강력 추천합니다] 아주 좋고, 기한을 잘 지켰으며 제품 상태도 완벽하게 배송되었습니다. 최고예요!!!",none,,none
+40bd566703d449ff8a0bf6736fc0ab5f,cc43a0291c8a1508aa42c1f78ddd204a,,"Embora tenha demorado a chegar, valeu super a pena! Produto como o anunciado.",도착하는 데 시간은 좀 걸렸지만 아주 만족스럽습니다! 광고된 그대로의 제품입니다.,none,,late
+6724171084d26b569e214b882eb59721,0e1bd6280d543519379a15614783b9fe,,Recebi o produto fora do prazo!,배송 기한이 지나서 제품을 받았습니다!,late,,late
+8b93aff69ee0ebb74a12756258637d98,cdad365333623e415b8afe922b97aef9,,A foto do site enganou o tamanho do relogio. Achei que estava comprando o pequeno e era o grande.,사이트 사진 때문에 시계 크기를 착각했습니다. 작은 것을 사는 줄 알았는데 큰 것이었네요.,none,,none
