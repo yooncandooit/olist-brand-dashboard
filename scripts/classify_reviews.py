@@ -47,7 +47,7 @@ class Label(str, Enum):
 
 
 class Item(BaseModel):
-    review_id: str
+    i: int
     label: Label
 
 
@@ -55,7 +55,8 @@ def classify(client, rows, batch):
     out = {}
     for start in range(0, len(rows), batch):
         chunk = rows[start:start + batch]
-        payload = pd.DataFrame(chunk)[["review_id", "title", "message"]].to_json(orient="records", force_ascii=False)
+        # 32자 review_id 대신 묶음 안 번호를 보내 입력·출력 토큰을 줄인다
+        payload = pd.DataFrame(chunk)[["title", "message"]].rename_axis("i").reset_index().to_json(orient="records", force_ascii=False)
         for attempt in range(3):
             try:
                 resp = client.models.generate_content(
@@ -63,7 +64,7 @@ def classify(client, rows, batch):
                     contents=PROMPT + "\n리뷰 목록(JSON):\n" + payload,
                     config={"response_mime_type": "application/json", "response_schema": list[Item], "temperature": 0},
                 )
-                out.update({i.review_id: i.label.value for i in (resp.parsed or [])})
+                out.update({chunk[it.i]["review_id"]: it.label.value for it in (resp.parsed or []) if 0 <= it.i < len(chunk)})
                 break
             except Exception as e:  # 일시적 오류만 재시도, 3번 실패하면 그 묶음은 누락으로 남긴다
                 print(f"  재시도 {attempt + 1}: {type(e).__name__}")
