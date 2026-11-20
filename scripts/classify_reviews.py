@@ -16,6 +16,7 @@ from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = os.getenv("CLASSIFY_MODEL", "gemini-3.5-flash")
+THINKING_BUDGET = int(os.getenv("THINKING_BUDGET", "0"))
 
 PROMPT = """브라질 쇼핑몰의 포르투갈어 상품 리뷰를 읽고, 각 리뷰의 주된 불만 유형을 하나만 고르세요.
 리뷰 본문(title, message)만 보고 판단하세요.
@@ -64,7 +65,11 @@ def classify_chunk(client, chunk):
             resp = client.models.generate_content(
                 model=MODEL,
                 contents=PROMPT + "\n리뷰 목록(JSON):\n" + payload,
-                config={"response_mime_type": "application/json", "response_schema": list[Item], "temperature": 0},
+                config={
+                    "response_mime_type": "application/json", "response_schema": list[Item], "temperature": 0,
+                    # 생각 토큰이 출력의 대부분이라 끈다 (홀드아웃에서 정확도 유지 확인 후 결정)
+                    "thinking_config": {"thinking_budget": THINKING_BUDGET},
+                },
             )
             usage = resp.usage_metadata
             TOKENS["input"] += usage.prompt_token_count or 0
